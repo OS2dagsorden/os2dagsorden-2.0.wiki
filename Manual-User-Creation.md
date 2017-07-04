@@ -1,6 +1,7 @@
 Manuel brugeroprettelse på OS2DAGSORDEN
  
 Når man er logget ind som admin bruger har man følgende menu i toppen af siden:
+
 [BILLEDE_1]
  
 Punkterne på den er som følger:
@@ -46,6 +47,7 @@ Vær opmærksom på at ved brug af SSO løsninger vil dette ikke have nogen indf
 Bemærk at disse roller også kan være forskellig i de individuelle installationer.
 
 Under de forskellige roller som kan til eller fravælges på hver enkelt bruger der følgende valgmuligheder:
+
 [BILLEDE_4] 
 
 Følgende felter er til stede:
