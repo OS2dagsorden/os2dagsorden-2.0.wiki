@@ -18,6 +18,7 @@ Alt efter hvordan rettigheder er blevet sat op på de individuelle løsninger ka
 Det vigtigste er at “Personer” punktet findes, da det er her brugere bliver oprettet.
  
 Hvis du klikker på “Personer” kommer du til følgende side:
+
 [BILLEDE_2]
  
 Her bliver alle brugere på siden, både aktive og inaktive, vist.
