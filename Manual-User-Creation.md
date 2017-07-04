@@ -6,14 +6,14 @@ Når man er logget ind som admin bruger har man følgende menu i toppen af siden
 
 Punkterne på den er som følger:
  
-Dashboard
-Indhold
-Struktur
-Udseende
-Personer
-Moduler
-Indstillinger
-Rapporter
+* Dashboard
+* Indhold
+* Struktur
+* Udseende
+* Personer
+* Moduler
+* Indstillinger
+* Rapporter
  
 Alt efter hvordan rettigheder er blevet sat op på de individuelle løsninger kan disse ændre sig.
 Det vigtigste er at “Personer” punktet findes, da det er her brugere bliver oprettet.
