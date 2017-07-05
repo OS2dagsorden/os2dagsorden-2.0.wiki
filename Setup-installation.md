@@ -35,19 +35,19 @@ To start the installation process go to dagsorden.eu/install.php
 
 ## Translations importing
 ### Download translation file to your computer
-1. Go to the github.com/bellcom/os2dagsorden-2.0 locate and download da.po file:
-![Language po file](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po.png)
+1. Go to the github.com/os2dagsorden/os2dagsorden-2.0 locate and download da.po file:
+![Language po file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po.png)
 Save the file to your local folder
 
 2. In the "Regional and language" section go to Translate interface
-![Import translation file](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_import.png)
+![Import translation file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_import.png)
 
 * In the "Import" tab use "Browse" button to locate the da.po file you downloaded in the previous step
 * Import into: Danish (Dansk)
 * Mode: Strings in the uploaded file replace existing ones, new ones are added. The plural format is updated.
 
 ## OS2Dagsorden * > PDF setup
-Be sure that **os2web_pdf_converter** script (https://github.com/bellcom/os2web_pdf_converter) is downloaded into /var/www/dagsorden.eu/cron directory. 
+Be sure that **os2web_pdf_converter** script (https://github.com/os2dagsorden/os2web_pdf_converter) is downloaded into /var/www/dagsorden.eu/cron directory. 
 
 Be sure to have the technologies installed on the server where you use this script.
 
@@ -85,7 +85,7 @@ To schedule add following command into crontab.
 > 3. Custom StreamWrapper. acadre:// used to avoid media browser plus problems.
 
 Go to the Configuration In the section "OS2dagsorden Setup" select OS2dagsorden Settings
-![PDF converter settings](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
+![PDF converter settings](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
 Navigate down to the "* > PDF CONVERTING CONFIGURATION".
 
@@ -122,7 +122,7 @@ Provided path needs to exist and be writtable.
 
 Go to the Configuration In the section "OS2dagsorden Setup" select OS2dagsorden Settings
 
-![Configuration](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_pdf.png)
+![Configuration](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_pdf.png)
 
 Navigate down to the "PDF > HTML Converter settings".
 * Path to pdf2htmlEX: /usr/local/bin/pdf2htmlEX
@@ -140,7 +140,7 @@ Temporary directory:
  
 ##Disabling default People view
 Navigate to Structure views page
-![Disable the default people view](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_view1.png)
+![Disable the default people view](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_view1.png)
 
 Search for "Administration: Users" view and disable it.
 
@@ -151,14 +151,14 @@ There are three type of meetings. They are Acadre, eDoc and SBSYS (and agenda ma
 
 #### Let`s start working with Acadre.
 Now we have Acadre activated, eDoc and SBSYS deactivated (screenshot taken from Modules->OS2WEB - ESDH section):
-![Acadre 1](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.30.50.png)
+![Acadre 1](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.30.50.png)
 
 To setup meeting import from XML file go to OS2 Web setup. In Meeting import section set
 Path to Acadre publish folder: public://acadre/ (which means: public_html/sites/default/files/acadre)
 
 Approved committees: 57
 
-![Acadre 2](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.53.07.png)
+![Acadre 2](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.53.07.png)
 
 Copy example meeting from your local repository to 
 
@@ -172,7 +172,7 @@ folder. Try to find: "...<field sysid="57"/>..." in the file committeed ID is 57
 * Save configuration.
 
 Next go to configutation OS2 Web setup ESDH status tab. Press "Run import" button.
-![Import](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_import.png)
+![Import](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_import.png)
 * Confirm running in the next screen.
 
 Check if new content added in http://dagsorden.eu/admin/content
@@ -181,7 +181,7 @@ Check if new content added in http://dagsorden.eu/admin/content
 Now we need to set Acadre deactivated, eDoc activated.
 
 Go to the modules configurating page in section OS2Web - ESDH  unset "OS2Web Acadre ESDH meeting reimport" and activate "OS2Web eDoc ESDH System"
-![Edoc 1](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc11.png)
+![Edoc 1](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc11.png)
 
 The save configuration.
 
@@ -200,9 +200,9 @@ Note: committees names you can find in the XML files located in the
 (And I think the correct Committee is "Sunheads- og Forebyggelsesudvalget")
 
 folder. Try to find: "... <Committee>Internationalt Udvalg</Committee> ..." string in the file. Name is Internationalt Udvalg.
-![edoc 2](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc12.png)
+![edoc 2](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc12.png)
 _Note: some kind of eDoc committees need to use "Source of bullet content" set to Use PDF._
-![Edoc 3](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc13.png)
+![Edoc 3](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc13.png)
 Save configuration.
 
 
@@ -220,7 +220,7 @@ Go to the Configuration In the section "OS2dagsorden Setup" select OS2dagsorden 
 **Help-button texts** – various help texts
 
 #### Frontpage layout settings set
-![Frontpage](https://github.com/bellcom/os2dagsorden-2.0/blob/master/images/frontpage.png)
+![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
 
 **Collapse/expand menu**:  decides whether a side menu expanded/collapsed.
 **Collapse/expand menu touch devices**: decides whether a side menu expanded/collapsed for touch devices (tabels, phone etc).
