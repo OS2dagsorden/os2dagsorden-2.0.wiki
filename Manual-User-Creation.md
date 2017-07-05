@@ -2,7 +2,7 @@ Manuel brugeroprettelse på OS2DAGSORDEN
  
 Når man er logget ind som admin bruger har man følgende menu i toppen af siden:
 
-![Billede_1](https://raw.githubusercontent.com/bellcom/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_1.png) 
+![Billede_1](https://raw.githubusercontent.com/os2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_1.png) 
 
 Punkterne på den er som følger:
  
