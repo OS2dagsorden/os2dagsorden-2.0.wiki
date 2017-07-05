@@ -20,7 +20,7 @@ Det vigtigste er at “Personer” punktet findes, da det er her brugere bliver 
  
 Hvis du klikker på “Personer” kommer du til følgende side:
 
-![Billede_2](https://raw.githubusercontent.com/bellcom/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_2.png) 
+![Billede_2](https://raw.githubusercontent.com/os2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_2.png) 
 
 Her bliver alle brugere på siden, både aktive og inaktive, vist.
 På denne side har du desuden mulighed for at oprette, redigere og slette brugere.
@@ -28,7 +28,7 @@ På denne side har du desuden mulighed for at oprette, redigere og slette bruger
 
 Hvis du klikker på linket “Tilføj bruger” som står med lyseblå tekst, bliver du sendt til følgende side:
 
-![Billede_3](https://raw.githubusercontent.com/bellcom/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_3.png) 
+![Billede_3](https://raw.githubusercontent.com/os2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_3.png) 
 
 Her kan du se de felter som bruges i sammenhæng med oprettelse af brugere på en os2dagsorden løsning.
  
@@ -48,7 +48,7 @@ Bemærk at disse roller også kan være forskellig i de individuelle installatio
 
 Under de forskellige roller som kan til eller fravælges på hver enkelt bruger der følgende valgmuligheder:
 
-![Billede_4](https://raw.githubusercontent.com/bellcom/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_4.png)
+![Billede_4](https://raw.githubusercontent.com/os2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20dokumentation/Billede_4.png)
 
 Følgende felter er til stede:
  
