@@ -47,7 +47,7 @@ Save the file to your local folder
 * Mode: Strings in the uploaded file replace existing ones, new ones are added. The plural format is updated.
 
 ## OS2Dagsorden * > PDF setup
-Be sure that **os2web_pdf_converter** script (https://github.com/os2dagsorden/os2web_pdf_converter) is downloaded into /var/www/dagsorden.eu/cron directory. 
+Be sure that **os2web_pdf_converter** script (https://github.com/bellcom/os2web_pdf_converter) is downloaded into /var/www/dagsorden.eu/cron directory. 
 
 Be sure to have the technologies installed on the server where you use this script.
 
