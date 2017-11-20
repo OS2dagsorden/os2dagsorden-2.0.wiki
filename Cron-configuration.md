@@ -13,8 +13,8 @@ In drupal cron can be configured on cron configuration page (**/admin/config/sys
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/cron_page.JPG) 
 
-For each job can be scheduled in own time (schedule link) or  use common cron settings (admin/config/system/cron/settings)
+For each job can be scheduled in own time (_**schedule**_ link) or  use common cron settings (**admin/config/system/cron/settings**)
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/common_cron_settings.JPG)
 
-Additionally time for cronjobs related with  meetings import can be configured on OS2dagsorden settings page. Go admin/config/os2dagsorden/settings and open  Indstillinger for cronjob kørsel
+Additionally time for cronjobs related with  meetings import can be configured on OS2dagsorden settings page. Go admin/config/os2dagsorden/settings and open  **Indstillinger for cronjob kørsel**
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/cron_settings.JPG)
