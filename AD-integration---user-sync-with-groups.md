@@ -95,3 +95,4 @@ Apache2
 /var/www/<domain>/simplesamlphp ← Installation mappe til Simplesamlphp.
 /var/www/<domain>/public_html ← Drupal installation
 
+## SSO configuration in Drupal
