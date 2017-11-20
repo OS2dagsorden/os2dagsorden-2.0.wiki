@@ -17,4 +17,4 @@ For each job can be scheduled in own time (schedule link) or  use common cron se
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/common_cron_settings.JPG)
 
 Additionally time for cronjobs related with  meetings import can be configured on OS2dagsorden settings page. Go admin/config/os2dagsorden/settings and open  Indstillinger for cronjob kørsel
-https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/cron_settings.JPG
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/cron_settings.JPG)
