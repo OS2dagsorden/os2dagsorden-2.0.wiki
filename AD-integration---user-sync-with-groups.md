@@ -96,3 +96,15 @@ Apache2
 /var/www/<domain>/public_html ← Drupal installation
 
 ## SSO configuration in Drupal
+Open  **/admin/config/people/simplesamlphp_auth**
+### Basic configuration
+Check **Activate authentication via SimpleSAMLphp** option.
+Check **Force https for login links** option. Make sure your server has SSL certificate.
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/Basic_settings.JPG)
+### User info and syncing
+Then we plugged in the attribute data from the claims to map into the Drupal user attributes.
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/user_settings.JPG)
+### Drupal Authentication
+Check  **Allow authentication with local Drupal account**s option if f you want to let people log in with local Drupal accounts (without using simpleSAMLphp). If you want to restrict this privilege to  user roles you can select needed roles in field below
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/drupal_auth.JPG)
