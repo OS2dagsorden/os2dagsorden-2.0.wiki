@@ -108,3 +108,7 @@ Then we plugged in the attribute data from the claims to map into the Drupal use
 ### Drupal Authentication
 Check  **Allow authentication with local Drupal account**s option if f you want to let people log in with local Drupal accounts (without using simpleSAMLphp). If you want to restrict this privilege to  user roles you can select needed roles in field below
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/drupal_auth.JPG)
+### User Provisioning
+“Register users” and “Enable authentication for manually created users” checkboxes need to be set, if Drupal account should be automatically created for users that authenticate using SimpleSAMLphp and manually created users can use  SimpleSAMLphp for authentication 
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/user_provisioning.JPG)
