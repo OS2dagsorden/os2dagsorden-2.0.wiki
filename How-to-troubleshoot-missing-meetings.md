@@ -16,6 +16,6 @@ So all messages related with meeting can be found in the log file by XML_ID
 **Where are log files can be found?**
 
 We are using Monolog logging on OS2Dagsorden.  All watchdog messages  are saved into log files (one file per day)  in the server.  Each file has  date in filenames,  so needed file can be easy found
-Path to folder with log files is set up here _**/admin/config/development/monolog/profile/watchdog/handler/rotating_file_handler/edit**_
+Path to folder with log files is set up here _/admin/config/development/monolog/profile/watchdog/handler/rotating_file_handler/edit_
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/watchdog_log_files.JPG)
