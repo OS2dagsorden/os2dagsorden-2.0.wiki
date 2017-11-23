@@ -112,3 +112,59 @@ Check  **Allow authentication with local Drupal account**s option if f you want 
 “Register users” and “Enable authentication for manually created users” checkboxes need to be set, if Drupal account should be automatically created for users that authenticate using SimpleSAMLphp and manually created users can use  SimpleSAMLphp for authentication 
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/user_provisioning.JPG)
+## LDAP configuration in Drupal
+Proceed to Administer -> Site Configuration -> LDAP Configuration (/admin/config/people/ldap/)
+
+### LDAP Servers
+Start by selecting _**Add LDAP Server Configuration**_
+
+**Connection Settings** - set up LDAP server attributes, such as Server name, server type, LDAP server IP and port.
+
+**Binding Method** - "Anonymous Bind" should be selected
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_servers_binding%20method.JPG)
+
+Within **Base DNs for LDAP users, groups, and other entries** set up  the common high-level DN for get all of the groups and their users. Next have to define some basic attributes, the AuthName attribute that hold username and the Email attribute that hold mail.
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_servers_users.JPG)
+
+**Ldap pagination** – define max number of entries returned at a time by your ldap server. 
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_server_pagination.JPG)
+
+### LDAP Authentication Settings
+Be sure that “**Mixed Mode**”  is selected in the **Allowable Authentications** 
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_servers_binding%20method.JPG)
+
+In **"Drupal User Account Creation"** section select **"Associate Drupal account with the LDAP entry..."**, in "**Existing Drupal User Account Conflict**" group and “C**reate accounts automatically for ldap authenticated users…**”  In "**Account Creation for LDAP Authenticated Users**" group
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_auth_user_create.JPG)
+
+For the entire **Email section** select follows options
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_auth_email.JPG)
+
+### LDAP to drupal role Configuration
+
+Main goal of these settings to map of LDAP user to drupal role 
+
+Use strategy II and define DN string attribute that you want to use for role mapping
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_auth_role.JPG)
+
+Map “raw authorization ids" to drupal roles using follows syntax raw authorization ids|drupal_role
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_auth_role_mapping.JPG)
+### User sync settings
+Define base DNs for users search. Each DNs start in new line. Each Base DN will be queried and results merged
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_query_base_DN.JPG)
+
+Define base DNs for inactive users
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_query_inactive_users.JPG)
+
+Define LDAP query filter and attributes that will be returned
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/LDAP_query_attr.JPG)
