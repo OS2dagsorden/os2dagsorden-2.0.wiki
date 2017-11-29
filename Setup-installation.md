@@ -1,55 +1,56 @@
-#Installation of os2dagsorden-2.0
-Throughout this installation guide we will use the name dagsorden.eu as installation name, installation path and installation URL. Whenever you encounter this name, please replace it with your own naming.
+#Installation af os2dagsorden-2.0
+Igennem hele denne guide vil vi bruge dagsorden.eu som installationsnavn, installationssti og installations URL.
+Når du ser dette navn skal du derfor erstatte det med navnet på din egen løsning.
 
-## Install profile
-To start the installation process go to dagsorden.eu/install.php
-1. Choose profile
-* Choose OS2DagsordenBasic install
-* Next screen
-2. Choose language
-* Language - English
-* Next screen
-3. Automatic actions starts
+## Installations profil
+For at starte installationen skal du tilgå URL'en dagsorden.eu/install.php
+1. Vælg profil
+* Vælg OS2DagsordenBasic installation
+* Næste skærm
+2. Vælg sprog
+* Sprog - English
+* Næste skærm
+3. Herefter starter der en automatisk proces
 * Verify requirements...
 * Set up database...
 * Install profile...
-* Next screen
-4. Configure site
+* Næste skærm
+4. Konfigurer side, her bruges engelske felttitler
 * Site name: OS2Dagsorden
 * Site e-mail address: noreply@bellcom.dk
 * Username: ******
 * E-mail address: drupal@bellcom.dk
 * Password: ******
 * Default country: Denmark
-* Default time zone: Timezone: Europpe/Copenhagen
-* Check for updates automatically: yes
-* Receive e-mail notifications: yes
-* Next screen
-5. Revert all features
-* next screen
+* Default time zone: Timezone: Europe/Copenhagen
+* Check for updates automatically: Ja
+* Receive e-mail notifications: Ja
+* Næste skærm
+5. Revert alle features
+* Næste skærm
 6. OS2Dagsorden
-* Choose ESDH plugin: Acadre
-* Configure os2dagsorden now? : no
-* next screen
-7. Finished
+* Vælg ESDH plugin: Acadre
+* Konfigurer os2dagsorden nu? : Nej
+* Næste skærm
+7. Du er nu færdig med basis installationen
 
-## Translations importing
-### Download translation file to your computer
-1. Go to the github.com/os2dagsorden/os2dagsorden-2.0 locate and download da.po file:
+## Importering af oversættelser
+### Hen oversættelsesfil til din computer
+1. Tilgå github.com/os2dagsorden/os2dagsorden-2.0 find og download da.po filen:
 ![Language po file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po.png)
-Save the file to your local folder
+Gem filen til lokal mappe
 
-2. In the "Regional and language" section go to Translate interface
+2. I "Regional and language" sektionen tilgå "Translate interface"
 ![Import translation file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_import.png)
 
-* In the "Import" tab use "Browse" button to locate the da.po file you downloaded in the previous step
+* I "Import" fanen skal du bruge "Browse" knappen til at finde den da.po du hentede i det foregående trin
 * Import into: Danish (Dansk)
-* Mode: Strings in the uploaded file replace existing ones, new ones are added. The plural format is updated.
+* Du skal vælge følgende mode: Strings in the uploaded file replace existing ones, new ones are added. The plural format is updated.
 
-## OS2Dagsorden * > PDF setup
-Be sure that **os2web_pdf_converter** script (https://github.com/bellcom/os2web_pdf_converter) is downloaded into /var/www/dagsorden.eu/cron directory. 
+## OS2Dagsorden * > PDF opsætning
+Vær opmærksom på at **os2web_pdf_converter** script (https://github.com/bellcom/os2web_pdf_converter) ligger i /var/www/dagsorden.eu/cron mappen på serveren. 
 
-Be sure to have the technologies installed on the server where you use this script.
+Vær sikker op at du har de følgende teknologier installeret på serveren du bruger når du kører dette script.
 
 #### mapitool (Convert .msg to .eml)
 
@@ -59,39 +60,39 @@ Be sure to have the technologies installed on the server where you use this scri
 
      gem install ruby-msg
 
-#### munpack (Unpack .eml files) 
+#### munpack (Bruges til at kunne pakke .eml files ud) 
 
      sudo apt-get install mpack
 
-#### soffice (Use libre or oo to convert any type to PDF) 
+#### soffice (Bruges til at konvertere Libre office til PDF) 
 
      sudo apt-get install libreoffice
 
-#### ImageMagick (Convert multipaged .tiff files to PDF) 
+#### ImageMagick (Konverter multisidede .tiff files til PDF) 
 
      sudo apt-get install imagemagick
 
-#### UnoConv (Convert documents from OpenOffice to PDF) 
+#### UnoConv (Konverterer dokumenter fra OpenOffice til PDF) 
 
      sudo apt-get install unoconv
 
-To schedule add following command into crontab.
+For at planlægge, tilføj følgende kommandoer til crontabben.
 
     php /var/www/dagsorden.eu/cron/os2web_pdf_converter.cron.php /var/www/dagsorden.eu/public_html/sites/default/files/os2convert /var/www/dagsorden.eu/public_html 
 
-> Arguments:
-> 1. Path to files which should be converted. This should either be an relative path or an absolute.
-> 2. Path to your Drupal instance. When providing a valid Drupal path, it tries to update the corrosponding file > entity in Drupal with the new .pdf URI. Providing the Drupal path bootstraps Drupal with database access.
-> 3. Custom StreamWrapper. acadre:// used to avoid media browser plus problems.
+> Argumenter:
+> 1. Sti til de filer som skal konverteres. Denne sti skal enten være en relativ sti eller en absolut sti.
+> 2. Stien til din Drupal instans. Når der bruges en valid Drupal sti vil løsningen automatisk forsøge at opdatere den tilsvarende filentitet i Drupal med den nye .pdf URI. Hvis der gives en Drupal sti bliver Drupal bootstrappet med databaseadgang.
+> 3. Custom StreamWrapper. acadre:// Bruges til at undgå media browsers plus problemer.
 
-Go to the Configuration In the section "OS2dagsorden Setup" select OS2dagsorden Settings
+Tilgå konfigurationen i sektionen "OS2Dagsorden Setup" vælg "OS2dagsorden Settings"
 ![PDF converter settings](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
-Navigate down to the "* > PDF CONVERTING CONFIGURATION".
+Find feltet "* > PDF CONVERTING CONFIGURATION".
 
-**Type of files to be converted when importing**: comma-separated list of file types whcih need to be converted
+**Type of files to be converted when importing**: En kommasepareret liste over filtyper der skal konverteres 
 
-**Directory to send the files for converting**: path to folder with files for convert. Be sure folder is exists, if no, you need to create this folder.
+**Directory to send the files for converting**: Sti til den mappe hvor filerne som skal konverteres ligger, vær sikker på at den mappe findes, hvis ikke skal den oprettes.
 
 _Note: public:// is the alias. Check its value on the configuration page in the "Media" section - File system "Public file system path"._
 
