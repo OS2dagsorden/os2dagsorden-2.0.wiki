@@ -94,257 +94,257 @@ Find feltet "* > PDF CONVERTING CONFIGURATION".
 
 **Directory to send the files for converting**: Sti til den mappe hvor filerne som skal konverteres ligger, vær sikker på at den mappe findes, hvis ikke skal den oprettes.
 
-_Note: public:// is the alias. Check its value on the configuration page in the "Media" section - File system "Public file system path"._
+_Note: public:// er et alias. Du kan se dens værdi på konfigurationssiden under media sektionen -> File system 
+ -> "Public file system path"._
 
-Please note that the above mentioned script only takes care about the actual file converting and nothing else. To let Drupal know about the converted files we are using extra drupal module os2web_converter_manager, which has a typical Drupal cron to facilitate its needs.
+Vær opmærksom på at førnævnte script kun håndterer selve konverteringen, og ikke noget andet.
+For at gøre Drupal opmærksom på de konverterede filer skal vi bruge et ekstra Drupal modul "os2web_converter_manager", som har et standard Drupal cronjob til at håndtere de behov der stilles.
 
-## OS2Dagsorden pdf2htmlEX setup
-Go to http://dagsorden.eu/admin/reports/status to search for the "OS2Dagsorden pdf2htmlEX" Error messages.
+## OS2Dagsorden pdf2htmlEX opsætning
+Tilgå http://dagsorden.eu/admin/reports/status for at finde fejlmeddelelser som er tagget med "OS2Dagsorden pdf2htmlEX".
 
-Error messages are: "Path for HTML files to be rendered is missing" and "Update pdf2htmlex version up to 0.6 or higher"
+Fejlmeddelelserne vil her være: "Path for HTML files to be rendered is missing" og "Update pdf2htmlex version up to 0.6 or higher"
 
-First of all we need to tell to OS2Dagsorden that we have already pdf2htmlEX installed. In a terminal use command to get the installation path:
+Først og fremmest skal OS2Dagsorden opsættes så en forbindelse til det allerede installerede pdf2htmlEX.
+I en terminal kan du finde installationsstien ved at bruge følgende kommando:
 
      which pdf2htmlEX
 
-you will get answer similar to this:
+Her vil du få et svar som ligner dette:
 
     /usr/local/bin/pdf2htmlEX
 
-
-If no answer received, it means that pdf2htmlEX is not installed. It's installaltion is well documented and support multiple platforms.
+Hvis der ikke kommer noget svar, betyder det at pdf2htmlEX ikke er installeret. Installationen af dette er veldokumenteret og understøtter flere platforme.
 ​
-
-Optionally you can provide a custom path to where to save the rendered HTML. If the path is omitted, HTML are generated in the same place as the original files. Example: 
+Alternativt kan der opsættes en brugerdefineret sti hvor det renderede HTML skal gemmes. Hvis denne sti ikke er sat, bliver HTML gemt det samme sted som de originale filer, f.eks:
 
     /var/www/dagsorden.eu/public_html/sites/default/files/os2convert
 
-Provided path needs to exist and be writtable.
+Den sti som bruges skal findes og være skrivbar.
 
-Go to the Configuration In the section "OS2dagsorden Setup" select OS2dagsorden Settings
+Konfigurationen af dette kan findes i sektionen "OS2Dagsorden Setup" hvis du vælger "OS2Dagsorden Settings"
 
 ![Configuration](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_pdf.png)
 
-Navigate down to the "PDF > HTML Converter settings".
-* Path to pdf2htmlEX: /usr/local/bin/pdf2htmlEX
-* Path for HTML files to be rendered(optional).
+Find "PDF > HTML Converter settings".
+* Sti til pdf2htmlEX: /usr/local/bin/pdf2htmlEX
+* Sti som HTML filer skal gemmes på (valgfri).
 
-_Note: public:// is the alias. Check its value on the configuration page in the "Media" section - File system "Public file system path"_
+_Note: public:// er et alias. Du kan se dens værdi på konfigurationssiden under media sektionen -> File system 
+ -> "Public file system path"._
 
-Also you need to set Private file system path: 
+Du skal også opsætte stien til private filer:
 
     sites/default/files/private
 
-Temporary directory: 
+Temporary mappen skal lægges her: 
 
     /var/www/dagsorden.eu/tmp
  
-##Disabling default People view
-Navigate to Structure views page
+##Deaktivering af standard person visning
+Naviger til Struktur "oversigter" siden
 ![Disable the default people view](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_view1.png)
 
-Search for "Administration: Users" view and disable it.
+Søg efter viewet "Administration: Users" og deaktiver det.
+Efterfølgende skal der køres den følgende kommando i en terminal "drush cc all".
 
-After that run in the terminal "drush cc all" command to clear a cache.
 
-## Meeting import
-There are three type of meetings. They are Acadre, eDoc and SBSYS (and agenda management) that are supported
+## Møde import
+Der findes tre typer møder som er understøttet: Acadre, eDoc og SBSYS (Inkl. Agenda management)
 
-#### Let`s start working with Acadre.
-Now we have Acadre activated, eDoc and SBSYS deactivated (screenshot taken from Modules->OS2WEB - ESDH section):
+####Brug af Acadre.
+Nu hvor Acadre er aktiveret, er eDoc og SBSYS deaktiveret (screenshot er fra Moduler->OS2WEB - ESDH sektionen):
 ![Acadre 1](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.30.50.png)
 
-To setup meeting import from XML file go to OS2 Web setup. In Meeting import section set
-Path to Acadre publish folder: public://acadre/ (which means: public_html/sites/default/files/acadre)
+For at indstille importen fra XML filer, tilgå OS2Web opsætningen. I Møde import sektionen skal du opsætte en sti til Acadre publiceringsmappen: public://acadre/ (hvilket betyder: public_html/sites/default/files/acadre)
 
-Approved committees: 57
+Godkendte udvalg: 57
 
 ![Acadre 2](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.53.07.png)
 
-Copy example meeting from your local repository to 
+Kopier dit eksempelmøde fra dit lokale repo til:
 
-    public://acadre (from profiles/os2dagsorden/modules/os2web_acadre_esdh/example/ to sites/default/files/acadre/
+    public://acadre (fra profiles/os2dagsorden/modules/os2web_acadre_esdh/example/ til sites/default/files/acadre/
 
-Note: committees IDs you can find in the XML files located in the 
+Note: Udvalgs IDer kan findes i XML filerne som er lag i mappen: 
 
     /var/www/dagsorden.eu/public_html/sites/default/files/acadre/ 
 
-folder. Try to find: "...<field sysid="57"/>..." in the file committeed ID is 57.
-* Save configuration.
+Led efter: "...<field sysid="57"/>..." i filen, udvalgs ID er her 57.
+* Gem konfiguration.
 
-Next go to configutation OS2 Web setup ESDH status tab. Press "Run import" button.
+Efterfølgende skal du gå til OS2Web opsætningen og finde ESDH status fanen. Her skal du trykke på "Run import" knappen.
 ![Import](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_import.png)
-* Confirm running in the next screen.
+* Næste skærm bekræfter at importen kører.
 
-Check if new content added in http://dagsorden.eu/admin/content
+Check efterfølgende om der er kommet nyt indhold på http://dagsorden.eu/admin/content
 
-#### Let`s start working with eDoc.
-Now we need to set Acadre deactivated, eDoc activated.
+#### Brug af eDoc.
+Her skal Acadre deaktiveres og eDoc aktiveres.
 
-Go to the modules configurating page in section OS2Web - ESDH  unset "OS2Web Acadre ESDH meeting reimport" and activate "OS2Web eDoc ESDH System"
+Naviger til modulsiden igen og find OS2Web - ESDH, her skal du fjerne flueben i "OS2Web Acadre ESDH meeting reimport" og sætte flueben i "OS2Web eDoc ESDH System"
 ![Edoc 1](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc11.png)
 
-The save configuration.
+Gem derefter dine indstillinger.
 
-Copy files from your local repository to public://edoc
+Kopier filer fra din lokale kilde til public://edoc
 
-To setup  meeting import from XML file go to OS2 Web setup. In "Meeting import" section set
-Path to eDoc publish folder: public://edoc
+For at sætte importen fra XML filer op, skal du tilgå OS2Web indstillinger. I "Meeting import" sektionen skal du sætte stien til den mappe eDoc skal importere fra public://edoc
 
-In "Approved committees" paste committees name approved for publishing (comma separated list).
-Note: committees names you can find in the XML files located in the
+I "Godkendte udvalg" skal du kopiere navne på udvalg som er godkendt til publicering. (I en kommasepareret liste)
+Note: Udvalgsnavne kan findes i XML filen som ligger f.eks her:
 
      /var/www/dagsorden.eu/public_html/sites/default/files/edoc/04-04-2013 13.30.00/Dagsorden/21-03-2013 17.30.37/
 
-(I think the correct path is /var/www/dagsorden.eu/public_html/sites/default/files/edoc/04-04-2013 13.30.00/eDocAgendaPublishing.xml)
+(Den helt korrekte sti er /var/www/dagsorden.eu/public_html/sites/default/files/edoc/04-04-2013 13.30.00/eDocAgendaPublishing.xml)
 
-(And I think the correct Committee is "Sunheads- og Forebyggelsesudvalget")
+(Det korrekte navn er her "Sundheds- og Forebyggelsesudvalget")
 
-folder. Try to find: "... <Committee>Internationalt Udvalg</Committee> ..." string in the file. Name is Internationalt Udvalg.
+Led efter: "... <Committee>Internationalt Udvalg</Committee> ..." i filen. Navnet her er "Internationalt Udvalg".
 ![edoc 2](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc12.png)
-_Note: some kind of eDoc committees need to use "Source of bullet content" set to Use PDF._
+_Note: Nogle eDoc udvalg skal bruge "Source of bullet content" sat til at bruge PDF._
 ![Edoc 3](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc13.png)
-Save configuration.
+Gem dine indstillinger.
 
+Efterfølgende skal du gå til status siden og trykke på "Run import" knappen.
+Efter importen er kørt skal du i terminalen køre en "drush cron" kommando, for at der bliver genereret HTML fra pdf filerne.
 
-Next go to configutation OS2 Web setup ESDH status tab. Press "Run import" button.
+## OS2Dagsorden indstillinger 
+Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
-After import complete, run "drush cron" command in terminal to generate HTML files from pdf files.
+**Body text size**: body text skriftstørrelse i px
+**Titles text size**: titles skriftstørrelse px
+**Clear cache after import settings**:  aktiver/deaktiver clear cache efter importen er kørt 
+**Cron job frequencies settings**: Hvor ofte importen og konvertering køres
+**Help-button texts** – forskellige hjælpetekster
 
-## OS2Dagsorden settings 
-Go to the Configuration In the section "OS2dagsorden Setup" select OS2dagsorden Settings
-
-**Body text size**: body text font size in px
-**Titles text size**: titles font size in px
-**Clear cache after import settings**:  active/deactivate clear cahce after importing meetings
-**Cron job frequencies settings**: frequencies for acadre import and pdf to html conversion cron jobs
-**Help-button texts** – various help texts
-
-#### Frontpage layout settings set
+#### Indstillinger for layout på forsiden
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
 
-**Collapse/expand menu**:  decides whether a side menu expanded/collapsed.
-**Collapse/expand menu touch devices**: decides whether a side menu expanded/collapsed for touch devices (tabels, phone etc).
-**Hide side menu on those pages (touch)**: List the pages where the side menu will be hidden by default
-**Show/Hide search block title**: decides whether a search block title show/hide.
+**Collapse/expand menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
+**Collapse/expand menu touch devices**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
+**Hide side menu on those pages (touch)**: Liste over sider hvor sidemenuen bliver skjult.
+**Show/Hide search block title**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
 
-#### Latest 8 meetings/upcoming meetings settings set
-Switch between all/my committees meetings: decides whether the front page view will show 8 latest meeting from all committees or only from user committees
+#### Sidste 8/Kommende møder indstillinger
+Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle udvalg, eller kun brugerens egne udvalg.
 
-Checkboxes which decides:
+Tjekbokse der bestemmer:
 
-* whether a meeting title is visible on latest 8 meetings/upcoming meetings view.
-* whether a meeting committee is visible on latest 8 meetings/upcoming meetings view.
-* whether a meeting location is visible on latest 8 meetings/upcoming meetings view.
-* whether a closed indicator will be shown next to meeting if meeting has at least one bullet that is closed
+* Hvorvidt et mødes titel vises i sidste 8 eller kommende møder visningen.
+* Hvorvidt et mødes udvalg er synligt på forsidevisningen.
+* Hvorvidt et mødes Lokation er synligt på forsidevisningen.
+* Hvorvidt der vises en "Lukket" indikator ud for møder med mindst et lukket punkt.
 
-**Meeting title length**: specify how many characters the "møde column" should crop the text at.
+**Meeting title length**: Bestemmer hvor mange tegn "møde" må have før det bliver croppet.
 
-**Meeting location length**:  specify how many characters the location column should crop the text at.
+**Meeting location length**: Bestemmer hvor mange tegn "lokation" må have før det bliver croppet.
 
-#### General meeting import settings set
-**Participants delimeter sign**:  sign with which the participants of the meeting will be separated.
+#### Generelle mødeimport indstillinger
+**Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen.
 
-**Send notification of committees**: Comma-separated list of committees changing status of which should send an email notification.
+**Send notification of committees**: Kommasepareret liste over udvalg hvor der skal udsendes notifikationer pr. email.
 
-**Meeting notification email text** : the email body, which would be send to users interested in meeting publishing
+**Meeting notification email text** : Den tekst der der skal sendes til brugere som har valgt at modtage notifikationer. 
 
-**Meeting should be not older than**: If meeting is not older than the set amount of day, notification is sent. Otherwise notification process is skipped
+**Meeting should be not older than**: Hvis et importeret møde er ældre end dette nummer vil der ikke blive sendt en notifikation ud. 
 
-**Add prefix to Bilag/Sag bullet point attachments**: decides whether the will be added a prefix to Bilag or Case bullet point attachment on import.
+**Add prefix to Bilag/Sag bullet point attachments**: Bestemmer hvorvidt der skal tilføjes et præfix til bilag eller sags punkter under importen.
 
-**Political committees**: Comma-separated list of committees meetings of which should be tagged as POLITICAL during the import.
+**Political committees**: Kommasepareret liste over udvalg der skal markeres som POLITISK under mødeimport. 
 
-**Organisational committees**: Comma-separated list of committees meetings of which should be tagged as ORGANISATIONAL during the import.
+**Organisational committees**: Kommasepareret liste over udvalg der skal markeres som ORGANISATORISK under mødeimport. 
 
-**Filtered HTML tags lists**: Comma-separated list of html tags that want to filter out
+**Filtered HTML tags lists**: Kommasepareret liste over HTML tags der skal sorteres fra når mødet vises.
 
-**Striped HTML tags lists**: Comma-separated list of html tags that want to strip.
+**Striped HTML tags lists**: Kommasepareret liste over HTML tags der skal fjernes helt under import. 
 
-**Replace multiple &nbsp; tags with**: Tag what should be put into the document instead of multiple &nbsp; tags
+**Replace multiple &nbsp; tags with**: Hvilket tag skal bruges i dokumenter istedet for, hvis der bliver brugt flere &nbsp; tags
 
-**Link (a href) limit**:  Specify a max limit in chars, which a link can have. If the link has more than specified, then link text is trimmed and ... is added.
+**Link (a href) limit**: Bestemmer hvor mange tegn et link må være før der bliver indsat et (...)  
 
-#### Meeting search view settings set
-Checkboxes which decides:
+#### Indstillinger for visning af mødesøgning 
+Checkbokse som bestemmer følgende:
 
-* whether a meeting committee is visible on meeting search view.
-* whether a meeting location is visible on meeting search view.
-* whether a meeting status is visible on meeting search view.
-* whether the additional agenda meeting (tillaæegsdagsorden) will be included into the search results, when keyword is empty. If keyword is not empty additional agenda meeting will be included disregarding of this setting.
-* whether a closed indicator will be shown next to meeting if meeting has at least one bullet that is closed
-** Search start date**: sets the default search start date for meeting search
+* Hvorvidt et mødes udvalg er synligt på mødesøgningen.
+* Hvorvidt et mødes lokation er synligt på mødesøgningen.
+* Hvorvidt et mødes status er synligt på mødesøgningen.
+* Hvorvidt tillægsdagsordener skal inkluderes hvis der ikke søges direkte efter det
+* Hvorvidt der skal vises en "lukket" indikator ved mødet, hvis det har mindst et lukket punkt.
+** Search start date**: Bestemmer standard start dato for mødesøgningen.
 
-**Search end date**:  sets the default search end date for meeting search
+**Search end date**:  Bestemmer standard slut dato for mødesøgningen.
 
-#### Meeting in unpublished state notification
+#### Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand
 
-Sets up subject and  text  of notification  emails which sends when meetings are imported as unpublished
+Indstillinger for emne og tekst for den notifikation der sendes ud når der er møder som importeres som afpubliceret.
 
-#### Meeting view calendar settings
+#### Indstillinger for kalendervisning på mødevisningen
 
-Decides whether a committee short name will used instead of meeting name in the calendar view
+Bestemmer hvorvidt et udvalgs korte navn skal bruges istedet for alment navn i kalendervisningen
 
-#### Meeting view layout 
-**Expand all bullets on agenda page load**:  decides whether all bullet points will be expanded on page load
+#### Indstillinger for layout på Mødevisning 
+**Expand all bullets on agenda page load**:  Bestemmer hvorvidt alle punkter skal foldes ud når siden indlæses
 
-**Expand all attachments on bullet point open**:  decides whether all attachments will be expanded on bullet point open
+**Expand all attachments on bullet point open**:  Bestemmer hvorvidt alle bilag skal foldes ud når et punkt åbnes
 
-**Expand Bilag/ Sag**: decides whether a certain type of bullet point attachment will be expanded (activated) when functionality "Expand whole bullet point" is executed.
+**Expand Bilag/ Sag**: Bestemmer hvorvidt bestemte type bilag skal aktiveres når "Expand whole bullet point" er aktivt
 
-**Massive expand/collapse button**: decides whether massive expand/collapse button will be shown on meeting views.
+**Massive expand/collapse button**: Bestemmer hvorvidt knappen der folder alle punkter ud vises på mødet.
 
-Checkboxes which decides:
+Checkbokse som bestemmer følgende:
 
-* whether all bilags grouped under Bilag bullet point
-* whether all Cases/Sager grouped under Cases bullet point
-* whether case nr will be shown next to the bullet title
-* Meeting view settings
-* Checkboxes which decides:
+* Hvorvidt alle bilag bliver grupperet under et punkt som hedder "Bilag"
+* Hvorvidt alle sage bliver grupperet under et punkt som hedder "Sager"
+* Hvorvidt sagsnr. bliver vist ved siden af punktitlen
+* Checkbokse som bestemmer:
 
-* whether a meeting committee is visible on meeting view.
-* whether a meeting end date is visible on meeting view.
-* whether a meeting type field is visible on meeting view.
-* whether a samlet dokument link is visible on meeting view.
-* whether a list of cancelled participants is visible on meeting view
-* whether a print button is visible on each bullet point on meeting view.
-* whether a send to friend button is visible on each bullet point on meeting view.
-* whether a comments field is visible on meeting view.
-* whether a closed bullet point content will shown the same way as open bullet point - directly on the meeting view.
-* whether a bullet point attachment converted from PDF to HTML is going to be shown in the application. Can be useful to disable display if users are known to used old browser versions (>IE8).
-* whether in some places a short version (abbreviation) of the meeting will be used instead of the full title
-* whether bullet point "Afgøres i" will be shown
+* Hvorvidt et mødes udvalg er synligt på mødevisningen.
+* Hvorvidt et mødes slut dato er synligt på mødevisningen.
+* Hvorvidt et mødes type felt er synligt på mødevisningen.
+* Hvorvidt et mødes samlet dokument er synligt på mødevisningen..
+* Hvorvidt liste over deltagere som har meldt fra er synligt på mødevisningen.
+* Hvorvidt en print knap er synlig ved hvert punkt på mødevisningen.
+* Hvorvidt en send til en ven knap er synlig ved hvert punkt på mødevisningen.
+* Hvorvidt et mødes kommentarfelt er synligt på mødevisningen.
+* hvorvidt et lukket punkt vises på samme måde som et åbent punkt, direkte i mødevisningen.
+* Hvorvidt bilag som bliver konverteret fra PDF til HTML bliver vist i applikationen. Dette er nyttigt til at deaktivere visning hvis der er nogle brugere som har en ældre browserversion. (<IE8)
+* Hvorvidt der bruges forkortelser for mødet istedet for fuldt navn på forskellige steder.
+* Hvorvidt punktet "Afgøres i" bliver vist.
 
-**Sager group title**: Title for  group of Cases/Sager
+**Sager group title**: Titel for en gruppe Sager
 
-**Group closed bullet points as a separate block**: decides whether closed bullet points will be grouped separately as a additional block called "Lukket dagsorden", or put inline together the rest of the bullet points.
+**Group closed bullet points as a separate block**: Bestemmer hvorvidt lukkede punkter på et møde bliver vist som en samlet gruppe i en blok markeret som "Lukket dagsorden", eller om de skal vises på samme måde som resten af punkterne.
+**List of committees which agenda is completely hidden to those without the rights**: Kommasepareret liste over udvalg (Bestemt med ID) hvor dagsorden og samlet dokument er skjult for brugere uden tilladelse til at se dem.
 
-**List of committees which agenda is completely hidden to those without the rights**: Comma-separated list of committees ID which agenda and the summary (samlet dokument) is hidden to those without the rights
+_****Choose the page orientation of the generated PDF**: decides whether meetimg committee and date will be shown in bullet point title in PDF**_
 
-**Choose the page orientation of the generated PDF**: decides whether meetimg committee and date will be shown in bullet point title in PDF
 
-### Political/organizational category settings
-**Show meeting categories**: decides whether a meeting title in the calendar view will be prefixed with the meeting category ([P]olitical/[O]rganization)
 
-**Default value for user meeting category**:  Set default value for user meeting category.
+### Indstillinger for Politisk/Organisatoriske kategorier
+**Show meeting categories**: Bestemmer hvorvidt titler på møder bliver præfixet med en kategori ([P]olitisk/[O]rganisatorisk) 
 
-### Sidepane menu layout
-This decides committee will update the meeting link in Budget menu link in the side panel
+**Default value for user meeting category**:  Bestemmer standardværdien for mødekategori
 
-### Speaker paper settings
-Sharing speaker papers: decides whether speaker paper can be shared
+### Indstillinger for layout på sidemenu
+Bestemmer layout for sidemenuen
 
-Speaker paper sharing notification email subject and body:  The email template, which would be send to user with which the speaker paper has been shared
+### Indstillinger for talepapir
+Bestemmer hvorvidt talepapirer kan deles
 
-## Terminology settings
-Translations for buttons, block etc.
+## Indstillinger for notifikation omkring delt talepapir
+Den skabelon der skal bruges til at sende mails ud omkring delt talepapirer.
 
-## Quick quide pdf file
-Upload user guide file
+## Indstillinger for terminologi
+Oversættelse for knapper, blokke osv.
+
+## Quick guide PDF fil
+Giver mulighed for at uploade en Quick Guide PDF
 
 ## GIT-flow 
 Repository https://github.com/os2dagsorden/os2dagsorden-2.0
 
-For each Sprint is created separate branch. Commites for all tasks in this sprint goes into this branch. After approvement branch merged into master
+For hvert sprint laves der en seperat branch. Alle commits fra opgaver i dette sprint bliver lagt i denne branch, efter den er godkendt merges branchen ind i master.
 
-HOTFIXes go directly into master branch
+HOTFIXES bliver lagt direkte i master.
+
