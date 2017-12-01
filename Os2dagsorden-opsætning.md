@@ -1,3 +1,4 @@
+[[my internal link|internal-ref]]
 
 Konfigurationen af dette kan findes i sektionen "OS2Dagsorden Setup" hvis du vælger "OS2Dagsorden Settings"
 
