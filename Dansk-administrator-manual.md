@@ -1,3 +1,4 @@
+
 Konfigurationen af dette kan findes i sektionen "OS2Dagsorden Setup" hvis du vælger "OS2Dagsorden Settings"
 
 ![Configuration](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_pdf.png)
