@@ -1,18 +1,32 @@
 Indholdsfortegnelse
 
 [Indstillinger for layout på forsiden](#indstillinger-for-layout-på-forsiden)
+
 [Sidste 8/Kommende møder indstillinger](#sidste-8kommende-m%C3%B8der-indstillinger)
+
 [Generelle mødeimport indstillinger](#generelle-m%C3%B8deimport-indstillinger)
+
 [Indstillinger for visning af mødesøgning](#indstillinger-for-visning-af-m%C3%B8des%C3%B8gning)
-[Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand](#indstillinger-for-notifikation-ved-m%C3%B8der-publiceret-i-afpubliceret-tilstand)
+
+[Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand](#indstillinger-for-notifikation-
+ved-m%C3%B8der-publiceret-i-afpubliceret-tilstand)
+
 [Indstillinger for kalendervisning på mødevisningen](#indstillinger-for-kalendervisning-p%C3%A5-m%C3%B8devisningen)
+
 [Indstillinger for layout på Mødevisning](#indstillinger-for-layout-p%C3%A5-m%C3%B8devisning)
+
 [Indstillinger for Politisk/Organisatoriske kategorier](#indstillinger-for-politiskorganisatoriske-kategorier)
+
 [Indstillinger for layout på sidemenu](#indstillinger-for-layout-p%C3%A5-sidemenu)
+
 [Indstillinger for talepapir](#indstillinger-for-talepapir)
+
 [Indstillinger for notifikation omkring delt talepapir](#indstillinger-for-notifikation-omkring-delt-talepapir)
+
 [Indstillinger for terminologi](#indstillinger-for-terminologi)
+
 [Quick guide PDF fil](#quick-guide-pdf-fil)
+
 []()
 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
