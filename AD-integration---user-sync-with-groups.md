@@ -96,6 +96,10 @@ Apache2
 /var/www/<domain>/public_html ← Drupal installation
 
 ## SSO configuration in Drupal
+Need to be enabled follows modules
+* simpleSAMLphp authentication
+* os2dagsorden simpleSAMLphp
+
 Open  **/admin/config/people/simplesamlphp_auth**
 ### Basic configuration
 Check **Activate authentication via SimpleSAMLphp** option.
