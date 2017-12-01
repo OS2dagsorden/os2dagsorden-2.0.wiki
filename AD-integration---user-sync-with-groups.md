@@ -97,10 +97,10 @@ Apache2
 
 ## SSO configuration in Drupal
 Need to be enabled follows modules
-* simpleSAMLphp authentication
-* os2dagsorden simpleSAMLphp
+* simpleSAMLphp Authentication
+* Os2dagsorden simpleSAMLphp
 
-Simplesamlphp needs to be running on the server and have SSL enabled.
+simpleSAMLphp needs to be running on the server and have SSL enabled.
 
 ### Configuration
 Open  **/admin/config/people/simplesamlphp_auth**
