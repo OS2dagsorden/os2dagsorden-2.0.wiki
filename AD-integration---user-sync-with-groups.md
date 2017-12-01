@@ -120,6 +120,15 @@ Check  **Allow authentication with local Drupal account**s option if f you want 
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SSO%20and%20ADFS/user_provisioning.JPG)
 ## LDAP configuration in Drupal
+Need to be enabled follows modules
+* LDAP Authentication
+* LDAP Authorization 
+* LDAP Authorization  Drupal Roles
+* LDAP Profile
+* LDAP SSO
+* LDAP Servers
+* OS2Dagsorden AD Integration
+
 Proceed to Administer -> Site Configuration -> LDAP Configuration (/admin/config/people/ldap/)
 
 ### LDAP Servers
