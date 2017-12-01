@@ -8,8 +8,7 @@ Indholdsfortegnelse
 
 [Indstillinger for visning af mødesøgning](#indstillinger-for-visning-af-m%C3%B8des%C3%B8gning)
 
-[Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand](#indstillinger-for-notifikation-
-ved-m%C3%B8der-publiceret-i-afpubliceret-tilstand)
+[Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand](#indstillinger-for-notifikation-ved-m%C3%B8der-publiceret-i-afpubliceret-tilstand)
 
 [Indstillinger for kalendervisning på mødevisningen](#indstillinger-for-kalendervisning-p%C3%A5-m%C3%B8devisningen)
 
