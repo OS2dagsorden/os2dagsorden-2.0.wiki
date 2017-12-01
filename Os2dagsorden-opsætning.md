@@ -6,7 +6,7 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 **Cron job frequencies settings**: Hvor ofte importen og konvertering køres
 **Help-button texts** – forskellige hjælpetekster
 
-### Indstillinger for layout på forsiden
+## Indstillinger for layout på forsiden
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
 
 **Collapse/expand menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
@@ -14,7 +14,7 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 **Hide side menu on those pages (touch)**: Liste over sider hvor sidemenuen bliver skjult.
 **Show/Hide search block title**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
 
-### Sidste 8/Kommende møder indstillinger
+## Sidste 8/Kommende møder indstillinger
 Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle udvalg, eller kun brugerens egne udvalg.
 
 Tjekbokse der bestemmer:
@@ -28,7 +28,7 @@ Tjekbokse der bestemmer:
 
 **Meeting location length**: Bestemmer hvor mange tegn "lokation" må have før det bliver croppet.
 
-### Generelle mødeimport indstillinger
+## Generelle mødeimport indstillinger
 **Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen.
 
 **Send notification of committees**: Kommasepareret liste over udvalg hvor der skal udsendes notifikationer pr. email.
@@ -51,7 +51,7 @@ Tjekbokse der bestemmer:
 
 **Link (a href) limit**: Bestemmer hvor mange tegn et link må være før der bliver indsat et (...)  
 
-### Indstillinger for visning af mødesøgning 
+## Indstillinger for visning af mødesøgning 
 Checkbokse som bestemmer følgende:
 
 * Hvorvidt et mødes udvalg er synligt på mødesøgningen.
@@ -63,15 +63,15 @@ Checkbokse som bestemmer følgende:
 
 **Search end date**:  Bestemmer standard slut dato for mødesøgningen.
 
-### Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand
+## Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand
 
 Indstillinger for emne og tekst for den notifikation der sendes ud når der er møder som importeres som afpubliceret.
 
-#### Indstillinger for kalendervisning på mødevisningen
+## Indstillinger for kalendervisning på mødevisningen
 
 Bestemmer hvorvidt et udvalgs korte navn skal bruges istedet for alment navn i kalendervisningen
 
-#### Indstillinger for layout på Mødevisning 
+## Indstillinger for layout på Mødevisning 
 **Expand all bullets on agenda page load**:  Bestemmer hvorvidt alle punkter skal foldes ud når siden indlæses
 
 **Expand all attachments on bullet point open**:  Bestemmer hvorvidt alle bilag skal foldes ud når et punkt åbnes
@@ -109,15 +109,15 @@ _****Choose the page orientation of the generated PDF**: decides whether meetimg
 
 
 
-### Indstillinger for Politisk/Organisatoriske kategorier
+## Indstillinger for Politisk/Organisatoriske kategorier
 **Show meeting categories**: Bestemmer hvorvidt titler på møder bliver præfixet med en kategori ([P]olitisk/[O]rganisatorisk) 
 
 **Default value for user meeting category**:  Bestemmer standardværdien for mødekategori
 
-### Indstillinger for layout på sidemenu
+## Indstillinger for layout på sidemenu
 Bestemmer layout for sidemenuen
 
-### Indstillinger for talepapir
+## Indstillinger for talepapir
 Bestemmer hvorvidt talepapirer kan deles
 
 ## Indstillinger for notifikation omkring delt talepapir
