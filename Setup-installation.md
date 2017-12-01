@@ -35,7 +35,7 @@ For at starte installationen skal du tilgå URL'en f.eks. dagsorden.eu/install.p
 7. Du er nu færdig med basis installationen
 
 ## Importering af oversættelser
-### Hen oversættelsesfil til din computer
+### Hent oversættelsesfil til din computer
 1. Tilgå github.com/os2dagsorden/os2dagsorden-2.0 find og download da.po filen:
 ![Language po file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po.png)
 Gem filen til lokal mappe
