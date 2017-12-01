@@ -1,4 +1,4 @@
-Indholdsfortegnelse
+#Indholdsfortegnelse
 
 [Indstillinger for layout på forsiden](#indstillinger-for-layout-på-forsiden)
 
