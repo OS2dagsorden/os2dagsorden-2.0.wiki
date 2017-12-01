@@ -1,21 +1,23 @@
-There are several causes of that why meeting is missing
+Der kan være flere forskellige årsager til manglende møder
 
-**1.Meeting committee is not added in whitelist**
+**1. Mødets udvalg er ikke blever tilføjet til whitelisten**
 
-Proceed to  Os2web settings page Indstillinger ->OS2Web indstillinger (admin/config/os2web/settings), and check, if meeting committee is exists in comma separated list in the “Approved committees” field
+Tilgå OS2web indstillinger her: Indstillinger ->OS2Web indstillinger (admin/config/os2web/settings)og tjek om mødets udvalg findes i den kommaseparerede liste som findes i "Godkendte udvalg" feltet.
+
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2web_approved_commitees.JPG)
 
-**2.Meeting was ignored during import**
+**2. Mødet blev ignoreret under importen**
 
-In this case, the corresponding entry should have been added to the log file. Log message format is:
+I denne situation vil der være en linje i logfilen hvor der står følgende:
  [XML_ID: !id] Agenda !meeting_sub_id will NOT be published. 
 
-So all messages related with meeting can be found in the log file by XML_ID
+Derfor kan alle beskeder relateret med et møde findes i logfilen ved at bruge XML_ID
 
-**Where are log files can be found?**
+**Hvor kan logfiler findes?**
 
-We are using Monolog logging on OS2Dagsorden.  All watchdog messages  are saved into log files (one file per day)  in the server.  Each file has  date in filenames,  so needed file can be easy found
-Path to folder with log files is set up here _/admin/config/development/monolog/profile/watchdog/handler/rotating_file_handler/edit_
+Vi bruger Monolog logging på OS2Dagsorden. Alle beskeder fra watchdog loggen gemmes i logfiler (En fil pr dag) på serveren. Hver enkelt fil har dato i filnavnet, så hvis det er nødvendigt er de lette at finde.
+Stien til logfilerne kan indstilles her:
+_/admin/config/development/monolog/profile/watchdog/handler/rotating_file_handler/edit_
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/watchdog_log_files.JPG)
