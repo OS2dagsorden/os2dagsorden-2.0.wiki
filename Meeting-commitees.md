@@ -27,12 +27,12 @@ In Acadre import we 2 ability for determinate list of committees, approved for p
 
 ![](https://github.com/os2dagsorden/os2dagsorden-2.0/raw/master/images/screen_shot_2017-06-22_at_20.53.07.png)
 
-
-
 **Active property**
+
 If committee has Active property, it accessible in meeting search form  and users can subscribe/unsubscribe to this committee
 
 **Publish** property using to set up meetings status during import. If committee has "unpublished"  value in this field, all new meetings in this commitee will be imported with unpublished status
+
 ### Subscribe/Unsubsrcibe to commitees
  On user settings page user can subscribe to committees or unsubscribe from. Click button MINE INDSTILLINGER button in top of page.
 
