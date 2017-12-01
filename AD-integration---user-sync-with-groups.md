@@ -99,7 +99,9 @@ Apache2
 Need to be enabled follows modules
 * simpleSAMLphp authentication
 * os2dagsorden simpleSAMLphp
+Simplesamlphp needs to be running on the server and have SSL enabled.
 
+### Configuration
 Open  **/admin/config/people/simplesamlphp_auth**
 ### Basic configuration
 Check **Activate authentication via SimpleSAMLphp** option.
