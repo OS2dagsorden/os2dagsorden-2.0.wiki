@@ -209,6 +209,28 @@ Gem dine indstillinger.
 Efterfølgende skal du gå til status siden og trykke på "Run import" knappen.
 Efter importen er kørt skal du i terminalen køre en "drush cron" kommando, for at der bliver genereret HTML fra pdf filerne.
 
+## Let's start with SBSYS
+In this case,  "OS2Web SBSYS ESDH System" module need to be enabled.
+
+Proceed to the modular page again and find OS2Web - ESDH,  disable "OS2Web Edoc ESDH meeting reimport" and enable the "OS2Web SBSYS ESDH System"
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SBSYS/modules.jpg) 
+
+Then save your settings.
+
+Copy files from your local source to public://sbsys
+
+To set the import from XML files, you must go to OS2Web settings. In the Referat Import section, you must set the path to the  SBSYS folder public://sbsys
+
+In " Approved committees " field, you must add all committees IDs, approved for publishing as  comma separated list
+
+https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SBSYS/settings.jpg
+
+Save your settings.
+
+Go to the status page and press the "Run Import" button. After the import is complete, you must run a "drush cron" command in the terminal to generate HTML from the pdf files.
+
+
 ## OS2Dagsorden indstillinger 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
