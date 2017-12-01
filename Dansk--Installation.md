@@ -1,11 +1,11 @@
-#Installation af os2dagsorden-2.0
+#Installation af OS2dagsorden-2.0
 Igennem hele denne guide vil vi bruge dagsorden.eu som installationsnavn, installationssti og installations URL.
 Når du ser dette navn skal du derfor erstatte det med navnet på din egen løsning.
 
 ## Installations profil
 For at starte installationen skal du tilgå URL'en f.eks. dagsorden.eu/install.php
 1. Vælg profil
-* Vælg OS2DagsordenBasic installation
+* Vælg OS2dagsordenBasic installation
 * Næste skærm
 2. Vælg sprog
 * Sprog - English
@@ -16,7 +16,7 @@ For at starte installationen skal du tilgå URL'en f.eks. dagsorden.eu/install.p
 * Install profile...
 * Næste skærm
 4. Konfigurer side, her bruges engelske felttitler
-* Site name: OS2Dagsorden
+* Site name: OS2dagsorden
 * Site e-mail address: noreply@bellcom.dk
 * Username: ******
 * E-mail address: drupal@bellcom.dk
@@ -28,26 +28,26 @@ For at starte installationen skal du tilgå URL'en f.eks. dagsorden.eu/install.p
 * Næste skærm
 5. Revert alle features
 * Næste skærm
-6. OS2Dagsorden
+6. OS2dagsorden
 * Vælg ESDH plugin: Acadre
-* Konfigurer os2dagsorden nu? : Nej
+* Konfigurer OS2dagsorden nu? : Nej
 * Næste skærm
 7. Du er nu færdig med basis installationen
 
 ## Importering af oversættelser
 ### Hent oversættelsesfil til din computer
-1. Tilgå github.com/os2dagsorden/os2dagsorden-2.0 find og download da.po filen:
-![Language po file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po.png)
+1. Tilgå github.com/OS2dagsorden/OS2dagsorden-2.0 find og download da.po filen:
+![Language po file](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_po.png)
 Gem filen til lokal mappe
 
 2. I "Regional and language" sektionen tilgå "Translate interface"
-![Import translation file](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_import.png)
+![Import translation file](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_po_import.png)
 
 * I "Import" fanen skal du bruge "Browse" knappen til at finde den da.po du hentede i det foregående trin
 * Import into: Danish (Dansk)
 * Du skal vælge følgende mode: Strings in the uploaded file replace existing ones, new ones are added. The plural format is updated.
 
-## OS2Dagsorden * > PDF opsætning
+## OS2dagsorden * > PDF opsætning
 Vær opmærksom på at **os2web_pdf_converter** script (https://github.com/bellcom/os2web_pdf_converter) ligger i /var/www/dagsorden.eu/cron mappen på serveren. 
 
 Vær sikker på at du har de følgende teknologier installeret på serveren du bruger når du kører dette script.
@@ -85,8 +85,8 @@ For at planlægge, tilføj følgende kommandoer til crontabben.
 > 2. Stien til din Drupal instans. Når der bruges en valid Drupal sti vil løsningen automatisk forsøge at opdatere den tilsvarende filentitet i Drupal med den nye .pdf URI. Hvis der gives en Drupal sti bliver Drupal bootstrappet med databaseadgang.
 > 3. Custom StreamWrapper. acadre:// Bruges til at undgå media browsers plus problemer.
 
-Tilgå konfigurationen i sektionen "OS2Dagsorden Setup" vælg "OS2dagsorden Settings"
-![PDF converter settings](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
+Tilgå konfigurationen i sektionen "OS2dagsorden Setup" vælg "OS2dagsorden Settings"
+![PDF converter settings](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
 Find feltet "* > PDF CONVERTING CONFIGURATION".
 
@@ -100,12 +100,12 @@ _Note: public:// er et alias. Du kan se dens værdi på konfigurationssiden unde
 Vær opmærksom på at førnævnte script kun håndterer selve konverteringen, og ikke noget andet.
 For at gøre Drupal opmærksom på de konverterede filer skal vi bruge et ekstra Drupal modul "os2web_converter_manager", som har et standard Drupal cronjob til at håndtere de behov der stilles.
 
-## OS2Dagsorden pdf2htmlEX opsætning
-Tilgå http://dagsorden.eu/admin/reports/status for at finde fejlmeddelelser som er tagget med "OS2Dagsorden pdf2htmlEX".
+## OS2dagsorden pdf2htmlEX opsætning
+Tilgå http://dagsorden.eu/admin/reports/status for at finde fejlmeddelelser som er tagget med "OS2dagsorden pdf2htmlEX".
 
 Fejlmeddelelserne vil her være: "Path for HTML files to be rendered is missing" og "Update pdf2htmlex version up to 0.6 or higher"
 
-Først og fremmest skal OS2Dagsorden opsættes så en forbindelse til det allerede installerede pdf2htmlEX.
+Først og fremmest skal OS2dagsorden opsættes så en forbindelse til det allerede installerede pdf2htmlEX.
 I en terminal kan du finde installationsstien ved at bruge følgende kommando:
 
      which pdf2htmlEX
@@ -122,9 +122,9 @@ Alternativt kan der opsættes en brugerdefineret sti hvor det renderede HTML ska
 
 Den sti som bruges skal findes og være skrivbar.
 
-Konfigurationen af dette kan findes i sektionen "OS2Dagsorden Setup" hvis du vælger "OS2Dagsorden Settings"
+Konfigurationen af dette kan findes i sektionen "OS2dagsorden Setup" hvis du vælger "OS2dagsorden Settings"
 
-![Configuration](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_pdf.png)
+![Configuration](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_pdf.png)
 
 Find "PDF > HTML Converter settings".
 * Sti til pdf2htmlEX: /usr/local/bin/pdf2htmlEX
@@ -143,7 +143,7 @@ Temporary mappen skal lægges her:
  
 ##Deaktivering af standard person visning
 Naviger til Struktur "oversigter" siden
-![Disable the default people view](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_po_view1.png)
+![Disable the default people view](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_po_view1.png)
 
 Søg efter viewet "Administration: Users" og deaktiver det.
 Efterfølgende skal der køres den følgende kommando i en terminal "drush cc all".
@@ -154,17 +154,17 @@ Der findes tre typer møder som er understøttet: Acadre, eDoc og SBSYS (Inkl. A
 
 ####Brug af Acadre.
 Nu hvor Acadre er aktiveret, er eDoc og SBSYS deaktiveret (screenshot er fra Moduler->OS2WEB - ESDH sektionen):
-![Acadre 1](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.30.50.png)
+![Acadre 1](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.30.50.png)
 
 For at indstille importen fra XML filer, tilgå OS2Web opsætningen. I Møde import sektionen skal du opsætte en sti til Acadre publiceringsmappen: public://acadre/ (hvilket betyder: public_html/sites/default/files/acadre)
 
 Godkendte udvalg: 57
 
-![Acadre 2](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.53.07.png)
+![Acadre 2](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.53.07.png)
 
 Kopier dit eksempelmøde fra dit lokale repo til:
 
-    public://acadre (fra profiles/os2dagsorden/modules/os2web_acadre_esdh/example/ til sites/default/files/acadre/
+    public://acadre (fra profiles/OS2dagsorden/modules/os2web_acadre_esdh/example/ til sites/default/files/acadre/
 
 Note: Udvalgs IDer kan findes i XML filerne som er lag i mappen: 
 
@@ -174,7 +174,7 @@ Led efter: "...<field sysid="57"/>..." i filen, udvalgs ID er her 57.
 * Gem konfiguration.
 
 Efterfølgende skal du gå til OS2Web opsætningen og finde ESDH status fanen. Her skal du trykke på "Run import" knappen.
-![Import](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_import.png)
+![Import](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_import.png)
 * Næste skærm bekræfter at importen kører.
 
 Check efterfølgende om der er kommet nyt indhold på http://dagsorden.eu/admin/content
@@ -183,7 +183,7 @@ Check efterfølgende om der er kommet nyt indhold på http://dagsorden.eu/admin/
 Her skal Acadre deaktiveres og eDoc aktiveres.
 
 Naviger til modulsiden igen og find OS2Web - ESDH, her skal du fjerne flueben i "OS2Web Acadre ESDH meeting reimport" og sætte flueben i "OS2Web eDoc ESDH System"
-![Edoc 1](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc11.png)
+![Edoc 1](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_edoc11.png)
 
 Gem derefter dine indstillinger.
 
@@ -201,15 +201,15 @@ Note: Udvalgsnavne kan findes i XML filen som ligger f.eks her:
 (Det korrekte navn er her "Sundheds- og Forebyggelsesudvalget")
 
 Led efter: "... <Committee>Internationalt Udvalg</Committee> ..." i filen. Navnet her er "Internationalt Udvalg".
-![edoc 2](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc12.png)
+![edoc 2](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_edoc12.png)
 _Note: Nogle eDoc udvalg skal bruge "Source of bullet content" sat til at bruge PDF._
-![Edoc 3](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/os2dagsorden-2.0_os2web_edoc13.png)
+![Edoc 3](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_edoc13.png)
 Gem dine indstillinger.
 
 Efterfølgende skal du gå til status siden og trykke på "Run import" knappen.
 Efter importen er kørt skal du i terminalen køre en "drush cron" kommando, for at der bliver genereret HTML fra pdf filerne.
 
-## OS2Dagsorden indstillinger 
+## OS2dagsorden indstillinger 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
 **Body text size**: body text skriftstørrelse i px
@@ -219,7 +219,7 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 **Help-button texts** – forskellige hjælpetekster
 
 #### Indstillinger for layout på forsiden
-![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
+![Frontpage](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/frontpage.png)
 
 **Collapse/expand menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
 **Collapse/expand menu touch devices**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
@@ -342,9 +342,8 @@ Oversættelse for knapper, blokke osv.
 Giver mulighed for at uploade en Quick Guide PDF
 
 ## GIT-flow 
-Repository https://github.com/os2dagsorden/os2dagsorden-2.0
+Repository https://github.com/OS2dagsorden/OS2dagsorden-2.0
 
 For hvert sprint laves der en seperat branch. Alle commits fra opgaver i dette sprint bliver lagt i denne branch, efter den er godkendt merges branchen ind i master.
 
 HOTFIXES bliver lagt direkte i master.
-
