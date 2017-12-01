@@ -224,8 +224,7 @@ To set the import from XML files, you must go to OS2Web settings. In the Referat
 
 In " Approved committees " field, you must add all committees IDs, approved for publishing as  comma separated list
 
-https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SBSYS/settings.jpg
-
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SBSYS/settings.JPG)
 Save your settings.
 
 Go to the status page and press the "Run Import" button. After the import is complete, you must run a "drush cron" command in the terminal to generate HTML from the pdf files.
