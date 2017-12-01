@@ -50,7 +50,7 @@ Gem filen til lokal mappe
 ## OS2Dagsorden * > PDF opsætning
 Vær opmærksom på at **os2web_pdf_converter** script (https://github.com/bellcom/os2web_pdf_converter) ligger i /var/www/dagsorden.eu/cron mappen på serveren. 
 
-Vær sikker op at du har de følgende teknologier installeret på serveren du bruger når du kører dette script.
+Vær sikker på at du har de følgende teknologier installeret på serveren du bruger når du kører dette script.
 
 #### mapitool (Convert .msg to .eml)
 
