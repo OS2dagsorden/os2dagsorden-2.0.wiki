@@ -5,7 +5,7 @@ Go to ****/admin/config/os2web/settings**** , open fieldset  _Acadre Service imp
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20Meeting%20Commitees/Importer_settings.JPG)
 
 All committees are stored into Committee taxonomy (os2web_meetings_tax_committee) ****/admin/structure/taxonomy/os2web_meetings_tax_committee****
-
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20Meeting%20Commitees/committee_list.JPG)
 
 ### Joined committees
 Committees can be found  by  committee SubID (came from ESDH system) or by  name.  
@@ -16,7 +16,7 @@ For example in Drupal  we have Arbejdsmarkedsudvalget committee  with SubID  54 
 
 List of existing committees with SubIDs (shown in the brackets near committee name) can see on this page /admin/structure/taxonomy/os2web_meetings_tax_committee
 
-![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20Meeting%20Commitees/committee_list.JPG)
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20Meeting%20Commitees/joined_committees.jpg)
 
 ### Subscribe/Unsubsrcibe to commitees
  On user settings page user can subscribe to committees or unsubscribe from. Click button MINE INDSTILLINGER button in top of page.
