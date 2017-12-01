@@ -1,1 +1,2 @@
 [Os2dagsorden opsætning](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Os2dagsorden-ops%C3%A6tning)
+[Fejlfinding ved manglende møder](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Fejlfinding-p%C3%A5-manglende-m%C3%B8der)
