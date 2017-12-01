@@ -3,7 +3,7 @@ Igennem hele denne guide vil vi bruge dagsorden.eu som installationsnavn, instal
 Når du ser dette navn skal du derfor erstatte det med navnet på din egen løsning.
 
 ## Installations profil
-For at starte installationen skal du tilgå URL'en dagsorden.eu/install.php
+For at starte installationen skal du tilgå URL'en f.eks. dagsorden.eu/install.php
 1. Vælg profil
 * Vælg OS2DagsordenBasic installation
 * Næste skærm
