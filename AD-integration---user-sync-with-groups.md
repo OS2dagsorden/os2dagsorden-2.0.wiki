@@ -129,6 +129,7 @@ Need to be enabled follows modules
 * LDAP Servers
 * OS2Dagsorden AD Integration
 
+### Configuration
 Proceed to Administer -> Site Configuration -> LDAP Configuration (/admin/config/people/ldap/)
 
 ### LDAP Servers
