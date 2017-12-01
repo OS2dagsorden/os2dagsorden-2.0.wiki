@@ -1,1 +1,1 @@
-[Opsætning](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Os2dagsorden-ops%C3%A6tning)
+[Os2dagsorden opsætning](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Os2dagsorden-ops%C3%A6tning)
