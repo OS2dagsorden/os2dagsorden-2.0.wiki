@@ -1,5 +1,7 @@
 Indholdsfortegnelse
-[create an anchor](#indstillinger-for-layout-på-forsiden)
+
+[Indstillinger for layout på forsiden](#indstillinger-for-layout-på-forsiden)
+
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
 **Body text size**: body text skriftstørrelse i px
