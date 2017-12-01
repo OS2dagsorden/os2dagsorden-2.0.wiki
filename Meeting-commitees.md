@@ -18,6 +18,21 @@ List of existing committees with SubIDs (shown in the brackets near committee na
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20Meeting%20Commitees/joined_committees.jpg)
 
+**Import property**
+
+In Acadre import we 2 ability for determinate list of committees, approved for publishing (see OS2Web settings page /admin/config/os2web/settings):
+1. To use Comma separated list of approved committees 
+1. To use positive committees list
+
+
+![](https://github.com/os2dagsorden/os2dagsorden-2.0/raw/master/images/screen_shot_2017-06-22_at_20.53.07.png)
+
+
+
+**Active property**
+If committee has Active property, it accessible in meeting search form  and users can subscribe/unsubscribe to this committee
+
+**Publish** property using to set up meetings status during import. If committee has "unpublished"  value in this field, all new meetings in this commitee will be imported with unpublished status
 ### Subscribe/Unsubsrcibe to commitees
  On user settings page user can subscribe to committees or unsubscribe from. Click button MINE INDSTILLINGER button in top of page.
 
