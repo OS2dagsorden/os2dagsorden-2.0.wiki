@@ -209,7 +209,7 @@ Gem dine indstillinger.
 Efterfølgende skal du gå til status siden og trykke på "Run import" knappen.
 Efter importen er kørt skal du i terminalen køre en "drush cron" kommando, for at der bliver genereret HTML fra pdf filerne.
 
-## Let's start with SBSYS
+## Using SBSYS
 In this case,  "OS2Web SBSYS ESDH System" module need to be enabled.
 
 Proceed to the modular page again and find OS2Web - ESDH,  disable "OS2Web Edoc ESDH meeting reimport" and enable the "OS2Web SBSYS ESDH System"
