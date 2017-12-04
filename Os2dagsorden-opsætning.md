@@ -59,13 +59,14 @@ Denne setting laves normalt under installationen, men vil man f.eks undgå at ex
 > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
-## Indstillinger for layout på forsiden
+## Indstillinger for forside layout
+Denne sektion giver mulighed for at ændre lidt på hvordan side menuen reagerer, hvilke sider den vises på, samt om titlen på søgeblokken vises.
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
 
-**Collapse/expand menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
-**Collapse/expand menu touch devices**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
-**Hide side menu on those pages (touch)**: Liste over sider hvor sidemenuen bliver skjult.
-**Show/Hide search block title**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
+**Udvid/Klapsammen på menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
+**Udvid/Fold sammen på touch enheder**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
+**Gem følgende sider på touch enheder**: Liste over sider hvor sidemenuen bliver skjult.
+**Vis/skjul titlen på søgeblokken**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
 ***
 
 ## Hjælpe-knap tekster
