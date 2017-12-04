@@ -30,13 +30,6 @@
 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
-
-
-
-## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
-
-Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
-
 ##Indstillinger for PDF konvertering (bør ikke ændres efter installtion)
 
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
@@ -49,8 +42,11 @@ Her har man mulighed for at bestemme om caching skal gendannes efter import af m
 
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 
-##Cron job frequencies settings 
-Hvor ofte importen og konvertering køres
+## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
+Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+
+## Indstillinger for PDF konvertering (bør ikke ændres efter installation)
+
 
 ## Indstillinger for layout på forsiden
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
