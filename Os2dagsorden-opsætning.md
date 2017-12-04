@@ -63,11 +63,11 @@ Denne setting laves normalt under installationen, men vil man f.eks undgå at ex
 Denne sektion giver mulighed for at ændre lidt på hvordan side menuen reagerer, hvilke sider den vises på, samt om titlen på søgeblokken vises.
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
 
-**Udvid/Klapsammen på menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
-**Udvid/Fold sammen på touch enheder**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
-**Gem følgende sider på touch enheder**: Liste over sider hvor sidemenuen bliver skjult.
-**Vis/skjul titlen på søgeblokken**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
-***
+* **Udvid/Klapsammen på menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
+* **Udvid/Fold sammen på touch enheder**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
+* **Gem følgende sider på touch enheder**: Liste over sider hvor sidemenuen bliver skjult.
+* **Vis/skjul titlen på søgeblokken**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
+* ***
 
 ## Hjælpe-knap tekster
 forskellige hjælpetekster
