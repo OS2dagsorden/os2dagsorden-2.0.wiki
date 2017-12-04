@@ -34,6 +34,9 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 
+***
+
+
 ##Indstillinger for Body text størrelse 
 body text skriftstørrelse i px
 
