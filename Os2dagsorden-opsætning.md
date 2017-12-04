@@ -40,11 +40,11 @@ Her har man mulighed for at bestemme om caching skal gendannes efter import af m
 > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
-## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
+## Indstillinger for cronjob kørsel 
 > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
-## Indstillinger for PDF konvertering (bør ikke ændres efter installation)
+## Indstillinger for PDF konvertering 
 Denne setting laves normalt under installationen, men vil man f.eks undgå at excel filer konverteres så skal man fjerne filtyperne for disse. Herefter vil de ikke længere blive konvertere. Har man modsat behovet for at få konverteret Outlook email filer skal man tilføje endelsen "msg". 
 ![PDF converter settings](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
@@ -52,7 +52,7 @@ Denne setting laves normalt under installationen, men vil man f.eks undgå at ex
 
 **Directory to send the files for converting**: Sti til den mappe hvor filerne som skal konverteres ligger, vær sikker på at den mappe findes, hvis ikke skal den oprettes.
 
-Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for layout på forsiden
@@ -182,7 +182,9 @@ Checkbokse som bestemmer følgende:
 _****Choose the page orientation of the generated PDF**: decides whether meetimg committee and date will be shown in bullet point title in PDF**_
 ***
 
-## Indstillinger for PDF > HTML konvertering (bør ikke rettes efter installation)
+## Indstillinger for PDF > HTML konvertering
+
+> > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for Politisk/Organisatoriske kategorier
