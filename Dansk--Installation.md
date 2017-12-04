@@ -37,11 +37,11 @@ For at starte installationen skal du tilgå URL'en f.eks. dagsorden.eu/install.p
 ## Importering af oversættelser
 ### Hent oversættelsesfil til din computer
 1. Tilgå github.com/OS2dagsorden/OS2dagsorden-2.0 find og download da.po filen:
-![Language po file](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_po.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_po.png)
 Gem filen til lokal mappe
 
 2. I "Regional and language" sektionen tilgå "Translate interface"
-![Import translation file](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_po_import.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_po_import.png)
 
 * I "Import" fanen skal du bruge "Browse" knappen til at finde den da.po du hentede i det foregående trin
 * Import into: Danish (Dansk)
