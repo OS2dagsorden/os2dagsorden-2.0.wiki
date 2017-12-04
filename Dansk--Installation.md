@@ -124,8 +124,7 @@ Den sti som bruges skal findes og være skrivbar.
 
 Konfigurationen af dette kan findes i sektionen "OS2dagsorden Setup" hvis du vælger "OS2dagsorden Settings"
 
-![Configuration](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_pdf.png)
-
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_pdf.png)
 Find "PDF > HTML Converter settings".
 * Sti til pdf2htmlEX: /usr/local/bin/pdf2htmlEX
 * Sti som HTML filer skal gemmes på (valgfri).
@@ -141,9 +140,9 @@ Temporary mappen skal lægges her:
 
     /var/www/dagsorden.eu/tmp
  
-##Deaktivering af standard person visning
+## Deaktivering af standard person visning
 Naviger til Struktur "oversigter" siden
-![Disable the default people view](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_po_view1.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_po_view1.png)
 
 Søg efter viewet "Administration: Users" og deaktiver det.
 Efterfølgende skal der køres den følgende kommando i en terminal "drush cc all".
