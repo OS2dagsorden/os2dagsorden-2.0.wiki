@@ -184,7 +184,7 @@ _****Choose the page orientation of the generated PDF**: decides whether meetimg
 
 ## Indstillinger for PDF > HTML konvertering
 
-> > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for Politisk/Organisatoriske kategorier
