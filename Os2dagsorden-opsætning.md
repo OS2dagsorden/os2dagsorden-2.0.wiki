@@ -53,6 +53,7 @@ Denne setting laves normalt under installationen, men vil man f.eks undgå at ex
 **Directory to send the files for converting**: Sti til den mappe hvor filerne som skal konverteres ligger, vær sikker på at den mappe findes, hvis ikke skal den oprettes.
 
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+***
 
 ## Indstillinger for layout på forsiden
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
@@ -109,6 +110,7 @@ Tjekbokse der bestemmer:
 **Replace multiple &nbsp; tags with**: Hvilket tag skal bruges i dokumenter istedet for, hvis der bliver brugt flere &nbsp; tags
 
 **Link (a href) limit**: Bestemmer hvor mange tegn et link må være før der bliver indsat et (...)  
+***
 
 ## Indstillinger for visning af mødesøgning 
 
@@ -124,18 +126,21 @@ Checkbokse som bestemmer følgende:
 ** Search start date**: Bestemmer standard start dato for mødesøgningen.
 
 **Search end date**:  Bestemmer standard slut dato for mødesøgningen.
+***
 
 ## Indstillinger for publicering i kladetilstand (email teksten)
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20PUBLICERING%20I%20KLADDETILSTAND.png)
 
 Indstillinger for emne og tekst for den notifikation der sendes ud når der er møder som importeres som afpubliceret.
+***
 
 ## Indstillinger for kalendervisning på mødevisningen
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20KALENDERVISNING.png)
 
 Bestemmer hvorvidt et udvalgs korte navn skal bruges istedet for alment navn i kalendervisningen
+***
 
 ## Indstillinger for layout på Mødevisning 
 
@@ -175,33 +180,42 @@ Checkbokse som bestemmer følgende:
 **List of committees which agenda is completely hidden to those without the rights**: Kommasepareret liste over udvalg (Bestemt med ID) hvor dagsorden og samlet dokument er skjult for brugere uden tilladelse til at se dem.
 
 _****Choose the page orientation of the generated PDF**: decides whether meetimg committee and date will be shown in bullet point title in PDF**_
+***
 
 ## Indstillinger for PDF > HTML konvertering (bør ikke rettes efter installation)
+***
 
 ## Indstillinger for Politisk/Organisatoriske kategorier
-
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20POLITISKE:ORGANISATORISKE%20KATEGORIER.png)
 
 **Show meeting categories**: Bestemmer hvorvidt titler på møder bliver præfixet med en kategori ([P]olitisk/[O]rganisatorisk) 
 
 **Default value for user meeting category**:  Bestemmer standardværdien for mødekategori
+***
 
 ## Position på sidefane pil
+***
 
 ## Setting-fil
 Download alle indstillinger til backup, eller overflytning fra test til produktion
+***
 
 ## Indstillinger for layout på sidemenu 
 Bestemmer layout for sidemenuen
+***
 
 ## Indstillinger for talepapir
 Bestemmer hvorvidt talepapirer kan deles og giver mulighed for at tilrette den email der udsendes til brugerne. 
+***
 
 ## Indstillinger for terminologi / taxonomi (oversættelser)
 Oversættelse for knapper, blokke osv.
+***
 
 ##Titles text size 
 titles skriftstørrelse px
+***
 
 ## Quick guide PDF fil
 Giver mulighed for at uploade en Quick Guide PDF
+***
