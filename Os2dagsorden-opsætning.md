@@ -37,11 +37,11 @@ body text skriftstørrelse i px
 ## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
 Her har man mulighed for at bestemme om caching skal gendannes efter import af møder. Så alle, med sikkerhed set det nyeste indhold.
 
-Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
-Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for PDF konvertering (bør ikke ændres efter installation)
