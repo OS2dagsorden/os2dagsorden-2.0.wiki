@@ -173,7 +173,7 @@ Led efter: "...<field sysid="57"/>..." i filen, udvalgs ID er her 57.
 * Gem konfiguration.
 
 Efterfølgende skal du gå til OS2Web opsætningen og finde ESDH status fanen. Her skal du trykke på "Run import" knappen.
-![Import](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_import.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_os2web_import.png)
 * Næste skærm bekræfter at importen kører.
 
 Check efterfølgende om der er kommet nyt indhold på http://dagsorden.eu/admin/content
