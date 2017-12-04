@@ -47,6 +47,8 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 ## Sidste 8/Kommende møder indstillinger
 Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle udvalg, eller kun brugerens egne udvalg.
 
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/SIDSTE%208%20M%C3%98DER:KOMMENDE%20M%C3%98DER.png)
+
 Tjekbokse der bestemmer:
 
 * Hvorvidt et mødes titel vises i sidste 8 eller kommende møder visningen.
