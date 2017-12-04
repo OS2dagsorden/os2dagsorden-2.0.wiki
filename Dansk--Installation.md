@@ -151,7 +151,7 @@ Efterfølgende skal der køres den følgende kommando i en terminal "drush cc al
 ## Møde import
 Der findes tre typer møder som er understøttet: Acadre, eDoc og SBSYS (Inkl. Agenda management)
 
-####Brug af Acadre.
+#### Brug af Acadre.
 Nu hvor Acadre er aktiveret, er eDoc og SBSYS deaktiveret (screenshot er fra Moduler->OS2WEB - ESDH sektionen):
 ![Acadre 1](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/screen_shot_2017-06-22_at_20.30.50.png)
 
