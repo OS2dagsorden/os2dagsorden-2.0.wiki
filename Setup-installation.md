@@ -209,25 +209,27 @@ Gem dine indstillinger.
 Efterfølgende skal du gå til status siden og trykke på "Run import" knappen.
 Efter importen er kørt skal du i terminalen køre en "drush cron" kommando, for at der bliver genereret HTML fra pdf filerne.
 
-## Using SBSYS
-In this case,  "OS2Web SBSYS ESDH System" module need to be enabled.
+## Brug af SBSYS
+Hvis der skal bruges SBSYS skal "OS2Web SBSYS ESDH System" aktiveres.
 
-Proceed to the modular page again and find OS2Web - ESDH,  disable "OS2Web Edoc ESDH meeting reimport" and enable the "OS2Web SBSYS ESDH System"
+Gå til modulsiden og deaktiver "OS2Web Edoc ESDH meeting reimport" og aktiver "OS2Web SBSYS ESDH System"
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SBSYS/modules.jpg) 
 
-Then save your settings.
+Derefter gemmer du indstillingerne.
 
-Copy files from your local source to public://sbsys
+Kopier dine filer fra lokal kilde til public://sbsys
 
-To set the import from XML files, you must go to OS2Web settings. In the Referat Import section, you must set the path to the  SBSYS folder public://sbsys
+For at aktivere import fra XML filer skal du gå til OS2web settings.
+I "Referat Import" sektionen skal du sætte stien til SBSYS mapppen, i det her tilfælde: public://sbsys
 
-In " Approved committees " field, you must add all committees IDs, approved for publishing as  comma separated list
+I "Godkendte udvalg" feltet skal du sætte alle de udvalg som skal importeres ved deres ID, det er formateret som en kommasepareret liste.
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20SBSYS/settings.JPG)
 Save your settings.
 
-Go to the status page and press the "Run Import" button. After the import is complete, you must run a "drush cron" command in the terminal to generate HTML from the pdf files.
+Gå til statussiden og tryk på "Run import" knappen.
+Efterfølgende skal der køres en "drush cron" kommando i terminalen, for at konvertere til HTML.
 
 
 ## OS2Dagsorden indstillinger 
