@@ -183,7 +183,7 @@ Check efterfølgende om der er kommet nyt indhold på http://dagsorden.eu/admin/
 Her skal Acadre deaktiveres og eDoc aktiveres.
 
 Naviger til modulsiden igen og find OS2Web - ESDH, her skal du fjerne flueben i "OS2Web Acadre ESDH meeting reimport" og sætte flueben i "OS2Web eDoc ESDH System"
-![Edoc 1](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_edoc11.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_os2web_edoc11.png)
 
 Gem derefter dine indstillinger.
 
