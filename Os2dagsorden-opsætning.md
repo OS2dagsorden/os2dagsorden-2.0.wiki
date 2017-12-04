@@ -64,7 +64,7 @@ Denne setting laves normalt under installationen, men vil man f.eks undgå at ex
 **Show/Hide search block title**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
 ***
 
-##Hjælpe-knap tekster
+## Hjælpe-knap tekster
 forskellige hjælpetekster
 ***
 
@@ -214,7 +214,7 @@ Bestemmer hvorvidt talepapirer kan deles og giver mulighed for at tilrette den e
 Oversættelse for knapper, blokke osv.
 ***
 
-##Titles text size 
+## Titles text size 
 titles skriftstørrelse px
 ***
 
