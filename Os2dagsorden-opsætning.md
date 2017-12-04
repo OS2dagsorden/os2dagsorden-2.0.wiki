@@ -46,7 +46,14 @@ Dette er typisk en setting der laves under installation og derefter forbliver ko
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 
 ## Indstillinger for PDF konvertering (bør ikke ændres efter installation)
+Denne setting laves normalt under installationen, men vil man f.eks undgå at excel filer konverteres så skal man fjerne filtyperne for disse. Herefter vil de ikke længere blive konvertere. Har man modsat behovet for at få konverteret Outlook email filer skal man tilføje endelsen "msg". 
+![PDF converter settings](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
+**Type of files to be converted when importing**: En kommasepareret liste over filtyper der skal konverteres 
+
+**Directory to send the files for converting**: Sti til den mappe hvor filerne som skal konverteres ligger, vær sikker på at den mappe findes, hvis ikke skal den oprettes.
+
+Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 
 ## Indstillinger for layout på forsiden
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
