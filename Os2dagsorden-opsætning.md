@@ -61,6 +61,9 @@ Tjekbokse der bestemmer:
 **Meeting location length**: Bestemmer hvor mange tegn "lokation" må have før det bliver croppet.
 
 ## Generelle mødeimport indstillinger
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20M%C3%98DEIMPORT.png)
+
 **Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen.
 
 **Send notification of committees**: Kommasepareret liste over udvalg hvor der skal udsendes notifikationer pr. email.
@@ -84,6 +87,9 @@ Tjekbokse der bestemmer:
 **Link (a href) limit**: Bestemmer hvor mange tegn et link må være før der bliver indsat et (...)  
 
 ## Indstillinger for visning af mødesøgning 
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20M%C3%98DES%C3%98GNING.png)
+
 Checkbokse som bestemmer følgende:
 
 * Hvorvidt et mødes udvalg er synligt på mødesøgningen.
@@ -97,13 +103,20 @@ Checkbokse som bestemmer følgende:
 
 ## Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand
 
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20PUBLICERING%20I%20KLADDETILSTAND.png)
+
 Indstillinger for emne og tekst for den notifikation der sendes ud når der er møder som importeres som afpubliceret.
 
 ## Indstillinger for kalendervisning på mødevisningen
 
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20KALENDERVISNING.png)
+
 Bestemmer hvorvidt et udvalgs korte navn skal bruges istedet for alment navn i kalendervisningen
 
 ## Indstillinger for layout på Mødevisning 
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/M%C3%98DEVISNINGS%20LAYOUT.png)
+
 **Expand all bullets on agenda page load**:  Bestemmer hvorvidt alle punkter skal foldes ud når siden indlæses
 
 **Expand all attachments on bullet point open**:  Bestemmer hvorvidt alle bilag skal foldes ud når et punkt åbnes
@@ -142,6 +155,9 @@ _****Choose the page orientation of the generated PDF**: decides whether meetimg
 
 
 ## Indstillinger for Politisk/Organisatoriske kategorier
+
+![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20POLITISKE:ORGANISATORISKE%20KATEGORIER.png)
+
 **Show meeting categories**: Bestemmer hvorvidt titler på møder bliver præfixet med en kategori ([P]olitisk/[O]rganisatorisk) 
 
 **Default value for user meeting category**:  Bestemmer standardværdien for mødekategori
