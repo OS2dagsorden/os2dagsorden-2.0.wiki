@@ -30,11 +30,20 @@
 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
-**Body text size**: body text skriftstørrelse i px
-**Titles text size**: titles skriftstørrelse px
-**Clear cache after import settings**:  aktiver/deaktiver clear cache efter importen er kørt 
-**Cron job frequencies settings**: Hvor ofte importen og konvertering køres
-**Help-button texts** – forskellige hjælpetekster
+## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
+
+## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
+
+##Indstillinger for PDF konvertering (bør ikke ændres efter installtion)
+
+##Titles text size 
+titles skriftstørrelse px
+
+##Clear cache after import settings  
+aktiver/deaktiver clear cache efter importen er kørt 
+
+##Cron job frequencies settings 
+Hvor ofte importen og konvertering køres
 
 ## Indstillinger for layout på forsiden
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
@@ -43,6 +52,9 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 **Collapse/expand menu touch devices**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
 **Hide side menu on those pages (touch)**: Liste over sider hvor sidemenuen bliver skjult.
 **Show/Hide search block title**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
+
+##Hjælpe-knap tekster
+forskellige hjælpetekster
 
 ## Sidste 8/Kommende møder indstillinger
 Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle udvalg, eller kun brugerens egne udvalg.
@@ -101,7 +113,7 @@ Checkbokse som bestemmer følgende:
 
 **Search end date**:  Bestemmer standard slut dato for mødesøgningen.
 
-## Indstillinger for notifikation ved møder publiceret i afpubliceret tilstand
+## Indstillinger for publicering i kladetilstand (email teksten)
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20PUBLICERING%20I%20KLADDETILSTAND.png)
 
@@ -152,7 +164,7 @@ Checkbokse som bestemmer følgende:
 
 _****Choose the page orientation of the generated PDF**: decides whether meetimg committee and date will be shown in bullet point title in PDF**_
 
-
+## Indstillinger for PDF > HTML konvertering (bør ikke rettes efter installation)
 
 ## Indstillinger for Politisk/Organisatoriske kategorier
 
@@ -162,17 +174,22 @@ _****Choose the page orientation of the generated PDF**: decides whether meetimg
 
 **Default value for user meeting category**:  Bestemmer standardværdien for mødekategori
 
-## Indstillinger for layout på sidemenu
+## Position på sidefane pil
+
+## Setting-fil
+Download alle indstillinger til backup, eller overflytning fra test til produktion
+
+## Indstillinger for layout på sidemenu 
 Bestemmer layout for sidemenuen
 
 ## Indstillinger for talepapir
-Bestemmer hvorvidt talepapirer kan deles
+Bestemmer hvorvidt talepapirer kan deles og giver mulighed for at tilrette den email der udsendes til brugerne. 
 
-## Indstillinger for notifikation omkring delt talepapir
-Den skabelon der skal bruges til at sende mails ud omkring delt talepapirer.
-
-## Indstillinger for terminologi
+## Indstillinger for terminologi / taxonomi (oversættelser)
 Oversættelse for knapper, blokke osv.
+
+##Indstillinger for Body text størrelse 
+body text skriftstørrelse i px
 
 ## Quick guide PDF fil
 Giver mulighed for at uploade en Quick Guide PDF
