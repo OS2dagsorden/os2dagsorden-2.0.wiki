@@ -31,16 +31,20 @@
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
 ## Indstillinger for Body text størrelse 
-body text skriftstørrelse i px
+Her er det muligt at sætte / ændre skriftstørelsen for den almindelige tekst visning. 
 ***
 
 ## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
-Her har man mulighed for at bestemme om caching skal gendannes efter import af møder. Så alle, med sikkerhed set det nyeste indhold.
+Her har man mulighed for at bestemme om caching skal gendannes efter import af møder. Så alle, med sikkerhed ser det nyeste indhold.
 
 > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for cronjob kørsel 
+Her er det muligt at bestemme hvor ofte de forskellige imports og konverteringer køres. Det kan være fra hvert 15. minut til 10 timer. 
+
+At sætte jobbet til at køre hvert 5 minut vil ofte ikke ændre noget idet selve serveren kun udfører jobs hvert 15 minut. Dette kan dog ændres på serveren, men kan medføre at flere imports kører i parallel. Hvilket kan give problemer. 
+
 > Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
