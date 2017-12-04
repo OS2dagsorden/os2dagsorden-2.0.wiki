@@ -70,7 +70,7 @@ Denne sektion giver mulighed for at ændre lidt på hvordan side menuen reagerer
 * ***
 
 ## Hjælpe-knap tekster
-forskellige hjælpetekster
+Her er det muligt at ændre i de hjælpe tekster man kan finde rundt om i OS2dagsorden. Der kan kun bruges almindelig tekst. Ikke HTML, links m.m.
 ***
 
 ## Sidste 8/Kommende møder indstillinger
