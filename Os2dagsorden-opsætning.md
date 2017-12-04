@@ -30,23 +30,19 @@
 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
-##Indstillinger for PDF konvertering (bør ikke ændres efter installtion)
-
-Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
-
-***
-
-
-##Indstillinger for Body text størrelse 
+## Indstillinger for Body text størrelse 
 body text skriftstørrelse i px
+***
 
 ## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
 Her har man mulighed for at bestemme om caching skal gendannes efter import af møder. Så alle, med sikkerhed set det nyeste indhold.
 
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+***
 
 ## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
 Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+***
 
 ## Indstillinger for PDF konvertering (bør ikke ændres efter installation)
 Denne setting laves normalt under installationen, men vil man f.eks undgå at excel filer konverteres så skal man fjerne filtyperne for disse. Herefter vil de ikke længere blive konvertere. Har man modsat behovet for at få konverteret Outlook email filer skal man tilføje endelsen "msg". 
@@ -65,9 +61,11 @@ Dette er typisk en setting der laves under installation og derefter forbliver ko
 **Collapse/expand menu touch devices**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
 **Hide side menu on those pages (touch)**: Liste over sider hvor sidemenuen bliver skjult.
 **Show/Hide search block title**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
+***
 
 ##Hjælpe-knap tekster
 forskellige hjælpetekster
+***
 
 ## Sidste 8/Kommende møder indstillinger
 Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle udvalg, eller kun brugerens egne udvalg.
@@ -84,6 +82,7 @@ Tjekbokse der bestemmer:
 **Meeting title length**: Bestemmer hvor mange tegn "møde" må have før det bliver croppet.
 
 **Meeting location length**: Bestemmer hvor mange tegn "lokation" må have før det bliver croppet.
+***
 
 ## Generelle mødeimport indstillinger
 
