@@ -201,9 +201,9 @@ Note: Udvalgsnavne kan findes i XML filen som ligger f.eks her:
 (Det korrekte navn er her "Sundheds- og Forebyggelsesudvalget")
 
 Led efter: "... <Committee>Internationalt Udvalg</Committee> ..." i filen. Navnet her er "Internationalt Udvalg".
-![edoc 2](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_edoc12.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_os2web_edoc12.png)
 _Note: Nogle eDoc udvalg skal bruge "Source of bullet content" sat til at bruge PDF._
-![Edoc 3](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/OS2dagsorden-2.0_os2web_edoc13.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/os2dagsorden-2.0_os2web_edoc13.png)
 Gem dine indstillinger.
 
 Efterfølgende skal du gå til status siden og trykke på "Run import" knappen.
@@ -219,7 +219,7 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 **Help-button texts** – forskellige hjælpetekster
 
 #### Indstillinger for layout på forsiden
-![Frontpage](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/frontpage.png)
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/frontpage.png)
 
 **Collapse/expand menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
 **Collapse/expand menu touch devices**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
