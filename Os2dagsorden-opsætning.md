@@ -30,17 +30,24 @@
 
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
-## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
+
+
 
 ## Indstillinger for cronjob kørsel (bør ikke ændres efter installation)
 
+Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+
 ##Indstillinger for PDF konvertering (bør ikke ændres efter installtion)
 
-##Titles text size 
-titles skriftstørrelse px
+Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 
-##Clear cache after import settings  
-aktiver/deaktiver clear cache efter importen er kørt 
+##Indstillinger for Body text størrelse 
+body text skriftstørrelse i px
+
+## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
+Her har man mulighed for at bestemme om caching skal gendannes efter import af møder. Så alle, med sikkerhed set det nyeste indhold.
+
+Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 
 ##Cron job frequencies settings 
 Hvor ofte importen og konvertering køres
@@ -188,8 +195,8 @@ Bestemmer hvorvidt talepapirer kan deles og giver mulighed for at tilrette den e
 ## Indstillinger for terminologi / taxonomi (oversættelser)
 Oversættelse for knapper, blokke osv.
 
-##Indstillinger for Body text størrelse 
-body text skriftstørrelse i px
+##Titles text size 
+titles skriftstørrelse px
 
 ## Quick guide PDF fil
 Giver mulighed for at uploade en Quick Guide PDF
