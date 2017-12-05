@@ -96,7 +96,7 @@ Tjekbokse hvor man vælger:
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20M%C3%98DEIMPORT.png)
 
-**Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen. Indsætter man <BR> kommer der et linieskift. Indsætter man , bliver medlemmerne adskilt med comma. 
+**Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen. Indsætter man `<BR>` kommer der et linieskift. Indsætter man , bliver medlemmerne adskilt med comma. 
 
 **Send notification of committees**: Kommasepareret liste over udvalg hvor der skal udsendes notifikationer pr. email.
 
