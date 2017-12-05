@@ -80,29 +80,29 @@ Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle 
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/SIDSTE%208%20M%C3%98DER:KOMMENDE%20M%C3%98DER.png)
 
-Tjekbokse der bestemmer:
+Tjekbokse hvor man vælger:
 
 * Hvorvidt et mødes titel vises i sidste 8 eller kommende møder visningen.
 * Hvorvidt et mødes udvalg er synligt på forsidevisningen.
 * Hvorvidt et mødes Lokation er synligt på forsidevisningen.
 * Hvorvidt der vises en "Lukket" indikator ud for møder med mindst et lukket punkt.
 
-**Meeting title length**: Bestemmer hvor mange tegn "møde" må have før det bliver croppet.
+**Meeting title length**: Bestemmer hvor mange tegn "møde" titlen må have før det bliver beskåret.
 
-**Meeting location length**: Bestemmer hvor mange tegn "lokation" må have før det bliver croppet.
+**Meeting location length**: Bestemmer hvor mange tegn "lokation" teksten må have før det bliver beskåret.
 ***
 
 ## Generelle mødeimport indstillinger
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20M%C3%98DEIMPORT.png)
 
-**Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen.
+**Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen. Indsætter man <BR> kommer der et linieskift. Indsætter man , bliver medlemmerne adskilt med comma. 
 
 **Send notification of committees**: Kommasepareret liste over udvalg hvor der skal udsendes notifikationer pr. email.
 
 **Meeting notification email text** : Den tekst der der skal sendes til brugere som har valgt at modtage notifikationer. 
 
-**Meeting should be not older than**: Hvis et importeret møde er ældre end dette nummer vil der ikke blive sendt en notifikation ud. 
+**Meeting should be not older than**: Hvis et importeret møde er ældre end dette nummer, **i antal dage**, vil der ikke blive sendt en notifikation ud. 
 
 **Add prefix to Bilag/Sag bullet point attachments**: Bestemmer hvorvidt der skal tilføjes et præfix til bilag eller sags punkter under importen.
 
