@@ -196,8 +196,8 @@ Oversættelse for knapper, blokke osv.
 ![termer](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Indstilliger_af_termer.png)
 ***
 
-## Titles text size 
-titles skriftstørrelse px
+## Størelsen på title 
+Her kan man indstille størelse på titler. 
 ![Titel tekst størelse](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/st%C3%B8rrelser_p%C3%A5_titel_tekst.png)
 ***
 
