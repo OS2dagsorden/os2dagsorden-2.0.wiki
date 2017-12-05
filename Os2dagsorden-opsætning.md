@@ -32,6 +32,8 @@ Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
 ## Indstillinger for Body text størrelse 
 Her er det muligt at sætte / ændre skriftstørelsen for den almindelige tekst visning. 
+
+> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
