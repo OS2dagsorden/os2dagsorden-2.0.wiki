@@ -173,28 +173,35 @@ _****Choose the page orientation of the generated PDF**: decides whether meetimg
 ***
 
 ## Position på sidefane pil
+![Side fane fil](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/position_paa_sidefane_pil.png)
 ***
 
 ## Setting-fil
 Download alle indstillinger til backup, eller overflytning fra test til produktion
+![Indstillinger](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/settings_fil.png)
 ***
 
 ## Indstillinger for layout på sidemenu 
 Bestemmer layout for sidemenuen
+![Side menu](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/sidefane_menu_layout.png)
 ***
 
 ## Indstillinger for talepapir
 Bestemmer hvorvidt talepapirer kan deles og giver mulighed for at tilrette den email der udsendes til brugerne. 
+![Talepapir](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/indstillinger_for_talepapir.png)
 ***
 
 ## Indstillinger for terminologi / taxonomi (oversættelser)
 Oversættelse for knapper, blokke osv.
+![termer](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Indstilliger_af_termer.png)
 ***
 
 ## Titles text size 
 titles skriftstørrelse px
+![Titel tekst størelse](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/st%C3%B8rrelser_p%C3%A5_titel_tekst.png)
 ***
 
 ## Quick guide PDF fil
 Giver mulighed for at uploade en Quick Guide PDF
+![Quick guide](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/quick_guide_pdf_fil.png)
 ***
