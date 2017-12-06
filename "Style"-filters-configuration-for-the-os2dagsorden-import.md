@@ -3,7 +3,9 @@ During of meeting's import are implemented the following changes in HTML
 1. `<img>` tag is deleted if file is missing on server
 2. all `<a name=Acadre>` tags are deleted
 3. all empty `<p></p>` tags are replaced with `<br/>` 
-4. all empty `<span>` and <a> tags deleted (in case of acadre import)
+4. all empty `<span>` and `<a>` tags deleted (in case of Acadre import)
+5. all `<p>` and `<span>` tags containing nothing but a non-breaking space (`&nbsp;`) are replaced with `<br/>` 
+6. all `<font>` `<i>` and `<u>` are stripped (= the tag itself is removed, while the content is preserved)
 
 Also you can specify custom settings for Styling/formatting of HTML
 
