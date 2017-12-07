@@ -1,36 +1,39 @@
-During of meeting's import are implemented the following changes in HTML
+Under mødeimport bliver følgende ændringer lavet i HTML
 
-1. `<img>` tag is deleted if file is missing on server
-2. all `<a name=Acadre>` tags are deleted
-3. all empty `<p></p>` tags are replaced with `<br/>` 
-4. all empty `<span>` and `<a>` tags deleted (in case of Acadre import)
-5. all `<p>` and `<span>` tags containing nothing but a non-breaking space (`&nbsp;`) are replaced with `<br/>` 
-6. all `<font>` `<i>` and `<u>` are stripped (= the tag itself is removed, while the content is preserved)
+1. `<img>` tags bliver fjernet hvis filen ikke er på serveren
+2. alle `<a name=Acadre>` tags bliver fjernet
+3. alle tomme `<p></p>` tags bliver erstattet med `<br/>` 
+4. alle tomme `<span>` og `<a>` tags bliver fjernet (ved f.eks Acadre import)
+5. alle `<p>` og `<span>` som ikke indeholder andet end et "non-breaking space" (`&nbsp;`) bliver erstattet med `<br/>` 
+6. alle `<font>`, `<i>` og `<u>` fjernes (Selve tagget bliver fjernet, mens selve indholdet bliver beholdt)
 
-Also you can specify custom settings for Styling/formatting of HTML
+Der kan desuden sættes specifikke indstillinger for styling/formatering af HTML
 
-## Custom settings for  Styling/formatting of HTML during meeting import
+## Brugerdefinerede indstillinger for styling/formatering af HTML under møde import
 
-Go to the Configuration In the section "OS2dagsorden Setup" select 'OS2dagsorden Settings' and open "******General meeting import settings******" set
+Gå til indstillingerne, i sektionen "OS2dagsorden Setup" vælg 'OS2dagsorden Settings' og find feltet "******General meeting import settings******" 
+Her kan der laves specifikke indstillinger
+
 ![General meeting import settings](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters.png)
-### Delete tags from HTLM
 
-If some tags need to be deleted from HTML during import, these tags should be added as coma-separated list into field "Striped HTML tags lists”. 
+### Fjernelse af tags fra HTML
+
+Hvis der skal fjernes specifikke tags fra HTML under importen skal de skrives i feltet "Stripped HTML tags lists” som set på billedet.
 
 ![Striped HTML tags](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters_striped_tags.png)
 
-### Remove style attribute from HTML-tag
-If you need remove inline style settings from  some HTML tags (attribute “style” in the tag) these tags should be added as coma-separated list into field " Filtered HTML tags lists” 
+### Fjernelse af style attributten fra HTML tag 
+Hvis der skal fjernes noget inline styling fra HTML tags (attributten "styl" i selve tagget) skal disse indtastes i feltet "Filtered HTML tags lists”
 
 ![Filter HTML tags](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters_filtered_tags.png)
 
-### Replace multiple `&nbsp;` tags in HTML
-If you need replace multiply  `&nbsp;` tags with some other tag, this tag should be added into field “Replace multiple `&nbsp;` tags with”. Fe.in case of example shown below this html `<p> example&nbsp;&nbsp;&nbsp;&nbspformat</p>` will be replaced with `<p> example&nbsp;format</p>`
+### Erstatning af flere `&nbsp;` tags i HTML
+Hvis der er flere `&nbsp;` tags som skal erstattes med et andet tag, skal dette tag sættes ind i feltet “Replace multiple `&nbsp;` tags with”. Eksempelvis vil nedenstående `<p> example&nbsp;&nbsp;&nbsp;&nbspformat</p>` blive erstattet med `<p> example&nbsp;format</p>`
 
 ![Multiple spaces](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_multipy_spaces.png)
 
-### Link text length limitation 
-If you need to set limit for link text length, you need Specify a max limit in chars, which a link can have in  field “Link (a href) limit”, characters that exceed the limits will be replaced with "..."
+### Begrænsning af længde linktekst 
+Hvis der skal sættes en øvre grænse for hvor langt en link tekst må være skal der specificeres et maksimalt antal tegn der må være i et link (a href). Alle tegn over denne grænse bliver erstattet med "..."
 ![Multiple spaces](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_link_limit.png)
 
 
