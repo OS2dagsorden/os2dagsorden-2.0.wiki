@@ -38,12 +38,12 @@ Denne sektion giver mulighed for at ændre lidt på, hvordan sidemenuen reagerer
 
 * **Udvid/Klapsammen på menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
 * **Udvid/Fold sammen på touch enheder**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
-* **Gem følgende sider på touch enheder**: Liste over sider, hvor sidemenuen bliver skjult.
+* **Gem sidemenuen på følgende sider på touch enheder**: Liste over sider, hvor sidemenuen bliver skjult, når der arbejdes på touch enheder.
 * **Vis/skjul titlen på søgeblokken**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
 * ***
 
 ## Hjælpe-knap tekster
-Her er det muligt at ændre i de hjælpe tekster man kan finde rundt om i OS2dagsorden. Der kan kun bruges almindelig tekst. Ikke HTML, links m.m.
+Her er det muligt for dig at ændre i de hjælpetekster, som du kan finde rundt om i OS2dagsorden. Der kan kun bruges almindelig tekst. Ikke HTML, links m.m.
 ***
 
 ## Sidste 8/Kommende møder indstillinger
@@ -51,14 +51,14 @@ Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle 
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/SIDSTE%208%20M%C3%98DER:KOMMENDE%20M%C3%98DER.png)
 
-Tjekbokse hvor man vælger:
+Tjekbokse hvor du vælger:
 
-* Hvorvidt et mødes titel vises i sidste 8 eller kommende møder visningen.
+* Hvorvidt et mødes titel vises i de sidste 8- eller kommende møder-visningen.
 * Hvorvidt et mødes udvalg er synligt på forsidevisningen.
-* Hvorvidt et mødes Lokation er synligt på forsidevisningen.
+* Hvorvidt et mødes lokation er synligt på forsidevisningen.
 * Hvorvidt der vises en "Lukket" indikator ud for møder med mindst et lukket punkt.
 
-**Meeting title length**: Bestemmer hvor mange tegn "møde" titlen må have før det bliver beskåret.
+**Meeting title length**: Bestemmer hvor mange tegn "møde"-titlen må have, før det bliver beskåret.
 
 **Meeting location length**: Bestemmer hvor mange tegn "lokation" teksten må have før det bliver beskåret.
 ***
