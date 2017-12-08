@@ -11,29 +11,29 @@ Der kan desuden sættes specifikke indstillinger for styling/formatering af HTML
 
 ## Brugerdefinerede indstillinger for styling/formatering af HTML under møde import
 
-Gå til indstillingerne i sektionen "OS2dagsorden Setup" og vælg 'OS2dagsorden Settings' og find feltet "******General meeting import settings******" 
+Gå til indstillingerne i sektionen "OS2dagsorden Setup" og vælg 'OS2dagsorden Settings' og find feltet "******General meeting import settings******". 
 Her kan der laves specifikke indstillinger
 
 ![General meeting import settings](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters.png)
 
 ### Fjernelse af tags fra HTML
 
-Hvis der skal fjernes specifikke tags fra HTML under importen skal de skrives i feltet "Stripped HTML tags lists” som set på billedet.
+Hvis du skal fjerne specifikke tags fra HTML under importen, skal de skrives i feltet "Stripped HTML tags lists”, som set på billedet.
 
 ![Striped HTML tags](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters_striped_tags.png)
 
 ### Fjernelse af style attributten fra HTML tag 
-Hvis der skal fjernes noget inline styling fra HTML tags (attributten "styl" i selve tagget) skal disse indtastes i feltet "Filtered HTML tags lists”
+Hvis der skal fjernes noget inline styling fra HTML tags (attributten "style" i selve tagget), skal disse indtastes i feltet "Filtered HTML tags lists”.
 
 ![Filter HTML tags](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters_filtered_tags.png)
 
 ### Erstatning af flere `&nbsp;` tags i HTML
-Hvis der er flere `&nbsp;` tags som skal erstattes med et andet tag, skal dette tag sættes ind i feltet “Replace multiple `&nbsp;` tags with”. Eksempelvis vil nedenstående `<p> example&nbsp;&nbsp;&nbsp;&nbspformat</p>` blive erstattet med `<p> example&nbsp;format</p>`
+Hvis der er flere `&nbsp;` tags, som skal erstattes med et andet tag, skal dette tag sættes ind i feltet “Replace multiple `&nbsp;` tags with”. Eksempelvis vil nedenstående `<p> example&nbsp;&nbsp;&nbsp;&nbspformat</p>` blive erstattet med `<p> example&nbsp;format</p>`
 
 ![Multiple spaces](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_multipy_spaces.png)
 
-### Begrænsning af længde linktekst 
-Hvis der skal sættes en øvre grænse for hvor langt en link tekst må være skal der specificeres et maksimalt antal tegn der må være i et link (a href). Alle tegn over denne grænse bliver erstattet med "..."
+### Begrænsning af linktekst længde 
+Hvis der skal sættes en øvre grænse for, hvor langt en linktekst må være, skal der specificeres et maksimalt antal tegn, der må være i et link (a href). Alle tegn over denne grænse bliver erstattet med "..."
 ![Multiple spaces](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_link_limit.png)
 
 
