@@ -1,17 +1,17 @@
 Under mødeimport bliver følgende ændringer lavet i HTML
 
-1. `<img>` tags bliver fjernet hvis filen ikke er på serveren
-2. alle `<a name=Acadre>` tags bliver fjernet
-3. alle tomme `<p></p>` tags bliver erstattet med `<br/>` 
-4. alle tomme `<span>` og `<a>` tags bliver fjernet (ved f.eks Acadre import)
-5. alle `<p>` og `<span>` som ikke indeholder andet end et "non-breaking space" (`&nbsp;`) bliver erstattet med `<br/>` 
-6. alle `<font>`, `<i>` og `<u>` fjernes (Selve tagget bliver fjernet, mens selve indholdet bliver beholdt)
+1. `<img>` tags bliver fjernet, hvis filen ikke er på serveren
+2. Alle `<a name=Acadre>` tags bliver fjernet
+3. Alle tomme `<p></p>` tags bliver erstattet med `<br/>` 
+4. Alle tomme `<span>` og `<a>` tags bliver fjernet (ved f.eks Acadre import)
+5. Alle `<p>` og `<span>` som ikke indeholder andet end et "non-breaking space" (`&nbsp;`) bliver erstattet med `<br/>` 
+6. Alle `<font>`, `<i>` og `<u>` fjernes (Selve tagget bliver fjernet, mens selve indholdet bliver beholdt)
 
-Der kan desuden sættes specifikke indstillinger for styling/formatering af HTML
+Der kan desuden sættes specifikke indstillinger for styling/formatering af HTML.
 
 ## Brugerdefinerede indstillinger for styling/formatering af HTML under møde import
 
-Gå til indstillingerne, i sektionen "OS2dagsorden Setup" vælg 'OS2dagsorden Settings' og find feltet "******General meeting import settings******" 
+Gå til indstillingerne i sektionen "OS2dagsorden Setup" og vælg 'OS2dagsorden Settings' og find feltet "******General meeting import settings******" 
 Her kan der laves specifikke indstillinger
 
 ![General meeting import settings](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/OS2Dagsorden%20style%20filters/os2dagsorden-2.0_style_filters.png)
