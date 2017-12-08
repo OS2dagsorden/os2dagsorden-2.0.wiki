@@ -53,14 +53,14 @@ Skift mellem alle/mine udvalg bestemmer hvorvidt forsiden viser møder fra alle 
 
 Tjekbokse hvor du vælger:
 
-* Hvorvidt et mødes titel vises i de sidste 8- eller kommende møder-visningen.
+* Hvorvidt et mødes titel vises på de seneste 8 eller kommende møder-visningen.
 * Hvorvidt et mødes udvalg er synligt på forsidevisningen.
 * Hvorvidt et mødes lokation er synligt på forsidevisningen.
 * Hvorvidt der vises en "Lukket" indikator ud for møder med mindst et lukket punkt.
 
-**Meeting title length**: Bestemmer hvor mange tegn "møde"-titlen må have, før det bliver beskåret.
+**Maks. længde på mødetitler**: Bestemmer hvor mange tegn "møde"-titlen må have, før den bliver beskåret.
 
-**Meeting location length**: Bestemmer hvor mange tegn "lokation" teksten må have før det bliver beskåret.
+**maks. længde på mødelokation**: Bestemmer hvor mange tegn "lokation"-teksten må have, før den bliver beskåret.
 ***
 
 ## Generelle mødeimport indstillinger
