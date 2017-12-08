@@ -56,7 +56,7 @@ Tjekbokse hvor du vælger:
 * Hvorvidt et mødes titel vises på de seneste 8 eller kommende møder-visningen.
 * Hvorvidt et mødes udvalg er synligt på forsidevisningen.
 * Hvorvidt et mødes lokation er synligt på forsidevisningen.
-* Hvorvidt der vises en "Lukket" indikator ud for møder med mindst et lukket punkt.
+* Hvorvidt der vises en "lukket" indikator ud for møder med mindst et lukket punkt.
 
 **Maks. længde på mødetitler**: Bestemmer hvor mange tegn "møde"-titlen må have, før den bliver beskåret.
 
@@ -67,27 +67,27 @@ Tjekbokse hvor du vælger:
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20M%C3%98DEIMPORT.png)
 
-**Participants delimeter sign**:  Hvilket tegn som bruges til at separere deltagere på mødevisningen. Indsætter man `<BR>` kommer der et linieskift. Indsætter man , bliver medlemmerne adskilt med comma. 
+**Afgrænsningstegn for deltagere**:  Hvilket tegn der bruges til at separere deltagere på mødevisningen. Indsætter du `<BR>` kommer der et linieskift. Indsætter du `,` bliver medlemmerne adskilt med komma. 
 
-**Send notification of committees**: Kommasepareret liste over udvalg hvor der skal udsendes notifikationer pr. email.
+**Notifikationsliste til udvalg**: Kommasepareret liste over udvalg, hvor der skal udsendes notifikationer pr. email.
 
-**Meeting notification email text** : Den tekst der der skal sendes til brugere som har valgt at modtage notifikationer. 
+**Tekst i notifikationsmail** : Den tekst der skal sendes til brugere, som har valgt at modtage notifikationer. 
 
-**Meeting should be not older than**: Hvis et importeret møde er ældre end dette nummer, **i antal dage**, vil der ikke blive sendt en notifikation ud. 
+**Mødet skal ikke være ældre end**: Hvis et importeret møde er ældre end dette nummer, **i antal dage**, vil der ikke blive sendt en notifikation ud. 
 
-**Add prefix to Bilag/Sag bullet point attachments**: Bestemmer hvorvidt der skal tilføjes et præfix til bilag eller sags punkter under importen.
+**Tilføje præfiks til Bilag/Sag**: Bestemmer hvorvidt der skal tilføjes et præfiks til bilag eller sags punkter under importen.
 
-**Political committees**: Kommasepareret liste over udvalg der skal markeres som POLITISK under mødeimport. 
+**Politiske udvalg**: Kommasepareret liste over udvalg, der skal markeres som POLITISK under mødeimport. 
 
-**Organisational committees**: Kommasepareret liste over udvalg der skal markeres som ORGANISATORISK under mødeimport. 
+**Organisatorisk udvalg**: Kommasepareret liste over udvalg, der skal markeres som ORGANISATORISK under mødeimport. 
 
-**Filtered HTML tags lists**: Kommasepareret liste over HTML tags der skal sorteres fra når mødet vises.
+**HTLM tags der skal filtreres fra**: Kommasepareret liste over HTML tags, der skal sorteres fra når mødet vises.
 
-**Striped HTML tags lists**: Kommasepareret liste over HTML tags der skal fjernes helt under import. 
+**Fjernede HTML tags**: Kommasepareret liste over HTML tags der skal fjernes helt under import. 
 
-**Replace multiple &nbsp; tags with**: Hvilket tag skal bruges i dokumenter istedet for, hvis der bliver brugt flere &nbsp; tags
+**Udskift mange &nbsp; tags med**: Hvilket tag skal bruges i dokumenter istedet for, hvis der bliver brugt flere &nbsp; tags.
 
-**Link (a href) limit**: Bestemmer hvor mange tegn et link må være før der bliver indsat et (...)  
+**Maks. længde på links**: Bestemmer hvor mange tegn et link må være, før der bliver indsat et (...)  
 ***
 
 ## Indstillinger for visning af mødesøgning 
@@ -99,18 +99,18 @@ Checkbokse som bestemmer følgende:
 * Hvorvidt et mødes udvalg er synligt på mødesøgningen.
 * Hvorvidt et mødes lokation er synligt på mødesøgningen.
 * Hvorvidt et mødes status er synligt på mødesøgningen.
-* Hvorvidt tillægsdagsordener skal inkluderes hvis der ikke søges direkte efter det
+* Hvorvidt tillægsdagsordener skal inkluderes, hvis der ikke søges direkte efter det.
 * Hvorvidt der skal vises en "lukket" indikator ved mødet, hvis det har mindst et lukket punkt.
-** Search start date**: Bestemmer standard start dato for mødesøgningen.
+**Startdato for søgning**: Bestemmer standard start dato for mødesøgningen.
 
-**Search end date**:  Bestemmer standard slut dato for mødesøgningen.
+**Slutdato for søgning**:  Bestemmer standard slut dato for mødesøgningen.
 ***
 
-## Indstillinger for publicering i kladetilstand (email teksten)
+## Indstillinger for publicering i kladdetilstand (email-teksten)
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20PUBLICERING%20I%20KLADDETILSTAND.png)
 
-Indstillinger for emne og tekst for den notifikation der sendes ud når der er møder som importeres som afpubliceret.
+Indstillinger for emne og tekst for den notifikation der sendes ud, når der er møder som importeres som afpubliceret.
 ***
 
 ## Indstillinger for kalendervisning på mødevisningen
@@ -120,57 +120,59 @@ Indstillinger for emne og tekst for den notifikation der sendes ud når der er m
 Bestemmer hvorvidt et udvalgs korte navn skal bruges istedet for alment navn i kalendervisningen
 ***
 
-## Indstillinger for layout på Mødevisning 
+## Indstillinger for layout på mødevisning 
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/M%C3%98DEVISNINGS%20LAYOUT.png)
 
-**Expand all bullets on agenda page load**:  Bestemmer hvorvidt alle punkter skal foldes ud når siden indlæses
+**Udvid alle punkter, når der indlæses en dagsorden**:  Bestemmer hvorvidt alle punkter skal foldes ud når siden indlæses
 
-**Expand all attachments on bullet point open**:  Bestemmer hvorvidt alle bilag skal foldes ud når et punkt åbnes
+**Fold alle bilag ud, når et punkt åbnes**:  Bestemmer hvorvidt alle bilag skal foldes ud når et punkt åbnes
 
-**Expand Bilag/ Sag**: Bestemmer hvorvidt bestemte type bilag skal aktiveres når "Expand whole bullet point" er aktivt
+**Bilags/Sags udfoldning**: Bestemmer hvorvidt bestemte type bilag skal aktiveres når "Expand whole bullet point" er aktivt
 
-**Massive expand/collapse button**: Bestemmer hvorvidt knappen der folder alle punkter ud vises på mødet.
+**Massiv fold ud-/fold ind-knap**: Bestemmer hvorvidt knappen der folder alle punkter ud vises på mødet.
 
 Checkbokse som bestemmer følgende:
 
-* Hvorvidt alle bilag bliver grupperet under et punkt som hedder "Bilag"
-* Hvorvidt alle sage bliver grupperet under et punkt som hedder "Sager"
-* Hvorvidt sagsnr. bliver vist ved siden af punktitlen
+* Hvorvidt alle bilag bliver grupperet under et punkt, som hedder "Bilag".
+* Hvorvidt alle sager bliver grupperet under et punkt, som hedder "Sager".
+* Hvorvidt sagsnr. bliver vist ved siden af punktitlen.
+
 * Checkbokse som bestemmer:
 
 * Hvorvidt et mødes udvalg er synligt på mødevisningen.
-* Hvorvidt et mødes slut dato er synligt på mødevisningen.
-* Hvorvidt et mødes type felt er synligt på mødevisningen.
-* Hvorvidt et mødes samlet dokument er synligt på mødevisningen..
-* Hvorvidt liste over deltagere som har meldt fra er synligt på mødevisningen.
-* Hvorvidt en print knap er synlig ved hvert punkt på mødevisningen.
-* Hvorvidt en send til en ven knap er synlig ved hvert punkt på mødevisningen.
+* Hvorvidt et mødes slutdato er synligt på mødevisningen.
+* Hvorvidt et mødes type-felt er synligt på mødevisningen.
+* Hvorvidt et mødes samlet dokument er synligt på mødevisningen.
+* Hvorvidt liste over deltagere, som har meldt fra, er synligt på mødevisningen.
+* Hvorvidt en print-knap er synlig ved hvert punkt på mødevisningen.
+* Hvorvidt en "send til en ven"-knap er synlig ved hvert punkt på mødevisningen.
 * Hvorvidt et mødes kommentarfelt er synligt på mødevisningen.
-* hvorvidt et lukket punkt vises på samme måde som et åbent punkt, direkte i mødevisningen.
-* Hvorvidt bilag som bliver konverteret fra PDF til HTML bliver vist i applikationen. Dette er nyttigt til at deaktivere visning hvis der er nogle brugere som har en ældre browserversion. (<IE8)
+* Hvorvidt et lukket punkt vises på samme måde som et åbent punkt, direkte i mødevisningen.
+* Hvorvidt bilag, som bliver konverteret fra PDF til HTML, bliver vist i applikationen. Dette er nyttigt til at deaktivere visning, hvis der er nogle brugere, som har en ældre browserversion. (<IE8)
 * Hvorvidt der bruges forkortelser for mødet istedet for fuldt navn på forskellige steder.
 * Hvorvidt punktet "Afgøres i" bliver vist.
 
-**Sager group title**: Titel for en gruppe Sager
+**Sagers gruppetitel**: Titel for en gruppe Sager.
 
-**Group closed bullet points as a separate block**: Bestemmer hvorvidt lukkede punkter på et møde bliver vist som en samlet gruppe i en blok markeret som "Lukket dagsorden", eller om de skal vises på samme måde som resten af punkterne.
-**List of committees which agenda is completely hidden to those without the rights**: Kommasepareret liste over udvalg (Bestemt med ID) hvor dagsorden og samlet dokument er skjult for brugere uden tilladelse til at se dem.
+**Gruppe for lukkede punkter i en blok**: Bestemmer hvorvidt lukkede punkter på et møde bliver vist som en samlet gruppe i en blok markeret som "Lukket dagsorden", eller om de skal vises på samme måde som resten af punkterne.
 
-_****Choose the page orientation of the generated PDF**: decides whether meetimg committee and date will be shown in bullet point title in PDF**_
+**Liste over udvalg, hvor dagsordenen er gemt for dem uden tilladelse**: Kommasepareret liste over udvalg (Bestemt med ID) hvor dagsorden og samlet dokument er skjult for brugere uden tilladelse til at se dem.
+
+_****Vælg side-opsætning for den genererede PDF**: Bestemmer om mødekomiteen og dato bliver vist som punkter i PDF-titlen**_
 ***
 
 ## Indstillinger for PDF > HTML konvertering
 
-> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en indstilling, der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for Politisk/Organisatoriske kategorier
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/INDSTILLINGER%20FOR%20POLITISKE:ORGANISATORISKE%20KATEGORIER.png)
 
-**Show meeting categories**: Bestemmer hvorvidt titler på møder bliver præfixet med en kategori ([P]olitisk/[O]rganisatorisk) 
+**Vis udvalgskategorier**: Bestemmer hvorvidt titler på møder bliver præfikset med en kategori ([P]olitisk/[O]rganisatorisk). 
 
-**Default value for user meeting category**:  Bestemmer standardværdien for mødekategori
+**Standardværdi for mødekategori**: Bestemmer standardværdien for mødekategori.
 ***
 
 ## Position på sidefane pil
@@ -178,12 +180,12 @@ _****Choose the page orientation of the generated PDF**: decides whether meetimg
 ***
 
 ## Setting-fil
-Download alle indstillinger til backup, eller overflytning fra test til produktion
+Download alle indstillinger til backup, eller overflytning fra test til produktion.
 ![Indstillinger](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/settings_fil.png)
 ***
 
 ## Indstillinger for layout på sidemenu 
-Bestemmer layout for sidemenuen
+Bestemmer layout for sidemenuen.
 ![Side menu](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/sidefane_menu_layout.png)
 ***
 
@@ -193,16 +195,16 @@ Bestemmer hvorvidt talepapirer kan deles og giver mulighed for at tilrette den e
 ***
 
 ## Indstillinger for terminologi / taxonomi (oversættelser)
-Oversættelse for knapper, blokke osv.
+Oversættelse for knapper, blokke, osv.
 ![termer](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Indstilliger_af_termer.png)
 ***
 
 ## Størelsen på title 
-Her kan man indstille størelse på titler. 
+Her kan du indstille størrelsen på titler. 
 ![Titel tekst størelse](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/st%C3%B8rrelser_p%C3%A5_titel_tekst.png)
 ***
 
 ## Quick guide PDF fil
-Giver mulighed for at uploade en Quick Guide PDF
+Giver dig mulighed for at uploade en Quick Guide PDF.
 ![Quick guide](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/quick_guide_pdf_fil.png)
 ***
