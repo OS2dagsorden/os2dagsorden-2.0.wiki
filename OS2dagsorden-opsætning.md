@@ -1,7 +1,7 @@
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
 ## Indstillinger for Body tekststørrelse 
-Her er det muligt at sætte / ændre skriftstørelsen for den almindelige tekstvisning. 
+Her er det muligt at sætte / ændre skriftstørrelsen for den almindelige tekstvisning. 
 
 > Dette er typisk en indstilling, der laves under installation og derefter forbliver konstant. 
 ***
