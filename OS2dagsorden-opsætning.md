@@ -25,20 +25,20 @@ Denne indstilling laves normalt under installationen, men vil du f.eks undgå at
 
 ![PDF converter settings](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
-**Type of files to be converted when importing**: En kommasepareret liste over filtyper der skal konverteres 
+**Filtyper der skal konverteres, når de importeres**: En kommasepareret liste over filtyper der skal konverteres. 
 
-**Directory to send the files for converting**: Sti til den mappe hvor filerne som skal konverteres ligger, vær sikker på at den mappe findes, hvis ikke skal den oprettes.
+**Stien til mappen, hvor de konverterede filer bliver gemt**: Sti til den mappe hvor filerne, som skal konverteres, gemmes. Her skal du være sikker på at den mappe findes, hvis den ikke findes, skal den oprettes først.
 
-> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en indstilling, der laves under installation og derefter forbliver konstant. 
 ***
 
-## Indstillinger for forside layout
-Denne sektion giver mulighed for at ændre lidt på hvordan side menuen reagerer, hvilke sider den vises på, samt om titlen på søgeblokken vises.
+## Indstillinger for forside-layout
+Denne sektion giver mulighed for at ændre lidt på, hvordan sidemenuen reagerer, hvilke sider den vises på og om titlen på søgeblokken vises.
 ![Frontpage](https://github.com/os2dagsorden/os2dagsorden-2.0/blob/master/images/frontpage.png)
 
 * **Udvid/Klapsammen på menu**:  Bestemmer hvorvidt sidemenuen er foldet ind/ud som standard.
 * **Udvid/Fold sammen på touch enheder**: Bestemmer hvorvidt sidemenuen er foldet ind/ud for mobilenheder.
-* **Gem følgende sider på touch enheder**: Liste over sider hvor sidemenuen bliver skjult.
+* **Gem følgende sider på touch enheder**: Liste over sider, hvor sidemenuen bliver skjult.
 * **Vis/skjul titlen på søgeblokken**: Bestemmer hvorvidt søgeblokkens titel bliver vist eller ej.
 * ***
 
