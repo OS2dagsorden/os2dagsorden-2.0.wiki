@@ -1,27 +1,28 @@
 Du kan finde indstillinger for OS2dagsorden i sektionen "OS2dagsorden Setup"
 
-## Indstillinger for Body text størrelse 
-Her er det muligt at sætte / ændre skriftstørelsen for den almindelige tekst visning. 
+## Indstillinger for Body tekststørrelse 
+Her er det muligt at sætte / ændre skriftstørelsen for den almindelige tekstvisning. 
 
-> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en indstilling, der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for cache rydning efter import (bør ikke ændres efter installation)
-Her har man mulighed for at bestemme om caching skal gendannes efter import af møder. Så alle, med sikkerhed ser det nyeste indhold.
+Her har du mulighed for at bestemme, om caching skal gendannes efter import af møder, så alle med sikkerhed ser det nyeste indhold.
 
-> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en indstilling, der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for cronjob kørsel 
-Her er det muligt at bestemme hvor ofte de forskellige imports og konverteringer køres. Det kan være fra hvert 15. minut til 10 timer. 
+Her er det muligt for dig at bestemme hvor ofte de forskellige imports og konverteringer køres. Det kan være fra hvert 15. minut til hver 10. time. 
 
-At sætte jobbet til at køre hvert 5 minut vil ofte ikke ændre noget idet selve serveren kun udfører jobs hvert 15 minut. Dette kan dog ændres på serveren, men kan medføre at flere imports kører i parallel. Hvilket kan give problemer. 
+At sætte jobbet til at køre hvert 5. minut vil ofte ikke ændre noget, da selve serveren kun udfører jobs hvert 15. minut. Dette kan dog ændres på serveren, men det kan medføre at flere imports kører i parallel, hvilket kan give problemer. 
 
-> Dette er typisk en setting der laves under installation og derefter forbliver konstant. 
+> Dette er typisk en indstilling, der laves under installation og derefter forbliver konstant. 
 ***
 
 ## Indstillinger for PDF konvertering 
-Denne setting laves normalt under installationen, men vil man f.eks undgå at excel filer konverteres så skal man fjerne filtyperne for disse. Herefter vil de ikke længere blive konvertere. Har man modsat behovet for at få konverteret Outlook email filer skal man tilføje endelsen "msg". 
+Denne indstilling laves normalt under installationen, men vil du f.eks undgå at Excel-filer konverteres, skal du fjerne filtyperne for disse. Herefter vil de ikke længere blive konverteret. Har du modsat behovet for at få konverteret Outlook email-filer skal du tilføje endelsen "msg". 
+
 ![PDF converter settings](https://github.com/OS2dagsorden/OS2dagsorden-2.0/blob/master/images/pdfconverter_settings.jpg)
 
 **Type of files to be converted when importing**: En kommasepareret liste over filtyper der skal konverteres 
