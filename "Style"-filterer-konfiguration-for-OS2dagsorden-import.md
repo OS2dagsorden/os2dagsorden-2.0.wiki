@@ -9,11 +9,11 @@ Under mødeimport bliver følgende ændringer lavet i HTML
 
 Der kan desuden sættes specifikke indstillinger for styling/formatering af HTML.
 
-`<img>` Bruges til at definere et billede i HTML
-`<a name=Acadre>` Bliver i den her sammenhæng brugt som et link da `<a>`tags betyder "Anchor" eller på almindelig dansk et "link"
-`<p></p>` Bruges til at definere at noget tekst er en "paragraph" eller en sætning, derfor ser man i nogen tilfælde at tomme `<p></p>` tags bruges til at lave mellemrum, da det bliver vist som en tom linje.
-`<span>` Bruges til at kunne lave ændringer på specifikke dele af tekst, f.eks inden i et andet tag
-`<font>`, `<i>` og `<u>` Bruges til at ændre på tekstens stil, dvs. om noget er kursivt, understreget eller bruger en helt anden skrifttype
+* `<img>` Bruges til at definere et billede i HTML
+* `<a name=Acadre>` Bliver i den her sammenhæng brugt som et link da `<a>`tags betyder "Anchor" eller på almindelig dansk et "link"
+* `<p></p>` Bruges til at definere at noget tekst er en "paragraph" eller en sætning, derfor ser man i nogen tilfælde at tomme `<p></p>` tags bruges til at lave mellemrum, da det bliver vist som en tom linje.
+* `<span>` Bruges til at kunne lave ændringer på specifikke dele af tekst, f.eks inden i et andet tag
+* `<font>`, `<i>` og `<u>` Bruges til at ændre på tekstens stil, dvs. om noget er kursivt, understreget eller bruger en helt anden skrifttype
 
 
 ## Brugerdefinerede indstillinger for styling/formatering af HTML under møde import
