@@ -5,3 +5,5 @@
 [Manuel bruger oprettelse](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Manuel-bruger-oprettelse)
 
 [Møde udvalg](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/M%C3%B8de-udvalg)
+
+[Batchoprettelse/redigering af brugere](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Batchoprettelse-redigering-af-brugere)
