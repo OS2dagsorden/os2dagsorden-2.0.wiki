@@ -16,9 +16,9 @@ Hvis du vælger "Brugerdefineret" kan du vælge farver ved at bruge følgende fe
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Colourpicker4.png)
 
 Felterne bliver oversat til dansk når løsningen lægges live.
-Body color -> Oversigtsfarve
-Secondary branding color -> Sekundær branding farve
-Primary branding color -> Primær branding farve
-Primary background color -> Primær baggrundsfarve
-Secondary background color -> Sekundær baggrundsfarve
-Boxes color -> Datafeltsfarve
+* Body color -> Oversigtsfarve
+* Secondary branding color -> Sekundær branding farve
+* Primary branding color -> Primær branding farve
+* Primary background color -> Primær baggrundsfarve
+* Secondary background color -> Sekundær baggrundsfarve
+* Boxes color -> Datafeltsfarve
