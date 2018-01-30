@@ -1,0 +1,1 @@
+[Release notes - 2015](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Release-notes-2015)
