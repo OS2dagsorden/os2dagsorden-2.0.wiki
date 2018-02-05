@@ -47,9 +47,8 @@ konvertere bilag til pdf og html.
 OS2dagsorden håndterer input fra Acadre MM, SBSYS, Ditmer Agenda Management og eDoc.
 
 ### Github (koden)
-Koden til OS2dagsorden kan hentes på Github: [https://github.com/os2dagsorden](b: https://github.com/os2dagsorden)
+Koden til OS2dagsorden kan hentes på Github: https://github.com/os2dagsorden
 
 ### JIRA (samarbejde)
 Samarbejdet vedr. OS2dagsorden foregår på JIRA:
-[https://os2web.atlassian.net/secure/RapidBoard.jspa?rapidView=5&view=planning](b: https://os2web.atlassian.net/secure/RapidBoard.jspa?rapidView=5&view=planning)
-
+https://os2web.atlassian.net/secure/RapidBoard.jspa?rapidView=5&view=planning
