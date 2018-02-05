@@ -26,7 +26,7 @@ Indholdsfortegnelse
    1. [Links til udvalg kan have forskellige farver](#links-til-udvalg-kan-have-forskellige-farver)
    1. [Forkortelse af udvalgsnavne](#forkortelse-af-udvalgsnavne)
    1. [Administration](#administration)
-1. [Ændringsønsker](#ædringsønsker)
+1. [Ændringsønsker](#Ændringsønsker)
 1. [Samlet oversigt over issues hånderet i releaset](#samlet-oversigt-over-issues-hånderet-i-releaset)
 
 ## OS2dagsorden
