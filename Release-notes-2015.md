@@ -34,6 +34,22 @@ blot der er internet.
 
 OS2dagsorden har ingen licensudgifter eller betaling for antallet af brugere. Så 4000 brugere
 koster det samme som 50 brugere om året – nemlig 0 kr.
+
 I Syddjurs Kommune har samtlige 3500 politikere, ledere og medarbejdere adgang til
 politiske og organisatoriske dagsordner og referater i OS2dagsorden. Løsningen bruges til så
-forskellige fora som stående politiske udvalg, MED, ledermøder og interne visitationsudvalg
+forskellige fora som stående politiske udvalg, MED, ledermøder og interne visitationsudvalg.
+
+### Teknologien
+OS2dagsorden er en selvstændig Drupal-løsning. Derudover anvendes OS2pdfconverter til at
+konvertere bilag til pdf og html.
+
+### Dagsordensproduktionssystemer
+OS2dagsorden håndterer input fra Acadre MM, SBSYS, Ditmer Agenda Management og eDoc.
+
+### Github (koden)
+Koden til OS2dagsorden kan hentes på Github: [https://github.com/os2dagsorden](b: https://github.com/os2dagsorden)
+
+### JIRA (samarbejde)
+Samarbejdet vedr. OS2dagsorden foregår på JIRA:
+[https://os2web.atlassian.net/secure/RapidBoard.jspa?rapidView=5&view=planning](b: https://os2web.atlassian.net/secure/RapidBoard.jspa?rapidView=5&view=planning)
+
