@@ -94,7 +94,7 @@ OS2dagsorden er et niveau 2-projekt under OS2 – Offentligt digitaliseringsfæl
 practice for udrulning samt at det er muligt at indgå aftale med leverandører om support og
 evt. drift.
 
-[image]
+![Introduktion til release – maj 2015](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/introduktion-til-release-0.png)
 
 OS2dagsorden anvendes af de enkelte myndigheder under eget driftsansvar.
 
@@ -114,12 +114,12 @@ Man kan nu anvende funktionaliteten ”Send dagsordenspunkt til en ven”, der g
 sende punkter til eksterne der ikke er brugere af løsningen. Funktionaliteten tilgås med det
 lille icon med brevet og den grønne pil.
 
-[image]
+![send til ven](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/send-til-ven-0.png)
 
 Man bliver herefter spurgt om kontakt info og kan give en besked om hvorfor man sender
 punktet. (se næste side)
 
-[image]
+![send til ven](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/send-til-ven-1.png)
 
 Det er muligt for administrator at begrænse funktionaliteten så visse punkter ikke kan sendes
 til brugere der ikke er i OS2dagsorden. 
@@ -127,16 +127,15 @@ til brugere der ikke er i OS2dagsorden.
 Det kan også sættes per bruger, men alene af administratoren. Dette sættes på bruger
 profilen.
 
-[image]
+![send til ven](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/send-til-ven-2.png)
 
 At sende til en ven medsender også dagsordenspunktets bilag og andet der er tilknyttet
 punktet.
 Det er løsningens administrator der beslutter om funktionaliteten skal være aktiveret i
 løsningen.
 
-[image]
-
 ### Mine indstillinger
+![Mine indstillinger](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/mine-indstillinger-0.png)
 Der er kommet en del tilføjelser til brugerens egen side (Mine indstillinger). Her beskriver vi
 blot hvordan disse ændringer optræder overfor den almindelige bruger. Der er yderligere
 funktionalitet som træder i kraft for administrator.
@@ -144,18 +143,18 @@ funktionalitet som træder i kraft for administrator.
 For den almindelige bruger ser kontoindstillingerne ud som nedenfor. Nedenfor er vist de
 felter man selv kunne redigere vedr. navn og organisation.
 
-[image]
+![Mine indstillinger](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/mine-indstillinger-1.png)
 
 I dette release er dette blevet forbedret med at brugeren selv kan styre hvad de vil se i
 kalenderen (hvis administrator giver dem lov9.
 
-[image]
+![Mine indstillinger](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/mine-indstillinger-2.png)
 
 Og det er desuden stadigt muligt selv at vælge hvilke udvalg man gerne vil følge. Løsningen er
 blevet forbedret så det er nemt at læse hvilke udvalg man følger samt tilmelde sig nye. Dette
 sker nu via ”drag and drop” under ”Mine indstillinger”. 
 
-[image]
+![Mine indstillinger](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/mine-indstillinger-3.png)
 
 ### Deling af talepapir
 Det er nu muligt at dele talepapirer med andre brugere. Det er en simpel udgave af denne
@@ -163,7 +162,7 @@ funktion og vi regner med at den løbende bliver udviklet.
 
 Deling af talepapir skal være aktiveret af din administrator for at det er muligt at benytte.
 
-[image]
+![Deling af talepapir](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/deling-af-talepapir-0.png)
 
 ## Nyheder for Dagsordenssamleren
 ### Brugervenlige udvalgsoversigter
@@ -178,14 +177,14 @@ Brugeren selv kan kun sætte ”følger” men admin kan tildele alle roller.
 * Følger+: Bruges til brugere som ikke er medlem af udvalget men skal have adgang til at se lukkede punkter.
 * Følger++: Bruges til brugere som ikke er medlem af udvalget men skal have adgang til at se lukkede punkter samt personfølsomme punkter. 
 
-[image]
+![Brugervenlige udvalgsoversigter](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/brugervenlige-udvalgsoversigter-0.png)
 
 ### Brugerroller
 Brugerrollerne er udvidet i dette release så man kan invitere personer udenfor kommunen
 ind i løsningen, og alene give dem adgang til at se de udvalg de er medlem af. Dette gøres på
 brugerens oversigt, der er udvidet som beskrevet nedenfor. 
 
-[image]
+![Brugerroller](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/brugerroller-0.png)
 
 Som dagsordenssamler og brugeradministrator bør du have adgang til ”Administrator+”, som
 kan ses ovenfor. 
@@ -194,7 +193,7 @@ kan ses ovenfor.
 Dagsordenssamlerens eller Administrator+'s oversigt på en brugerside er kan mere end hos
 brugeren selv. Dette er lavet for at håndtere alle de undtagelser der kan opstå.
 
-[image]
+![Kontoindstillinger](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/kontoindstillinger-0.png)
 
 ### "Budget"–knappen
 Nogle OS2-kommuner opretter et ESDH-møde til at håndtere emner og dokumenter i
@@ -202,7 +201,7 @@ forbindelse med den kommunale budgetlægningsproces. Herved bliver alle dokument
 informationer tilgængelige for politikkere såvel som medarbejdere i kommunen der har
 adgang til OS2dagsorden. I nogle kommuner, eks. Syddjurs, er det alle 3200 medarbejdere. 
 
-[image]
+!["Budget"–knappen](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/bugdet-knappen-0.png)
 
 Løsningen er tilrettet så det er nemt at synliggøre dette udvalg i højremenuen. Og linket i
 højremenuen vil altid vise den nyeste version af en dagsorden eller et refereat fra dette
@@ -210,14 +209,14 @@ udvalg.
 
 En administrator kan hjælpe med at sætte udvalget op. 
 
-[image]
+!["Budget"–knappen](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/bugdet-knappen-1.png)
 
 ## Nyheder for systemadministratorer
 ### Versionering
 Men det er nu muligt for alle at se hvilken version af OS2dagsorden der køres på, samt finde
 koden. Man får informationerne på den allerførste side, også selv om man ikke er logget ind.
 
-[image]
+![Versionering](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/versionering-0.png)
 
 ### Mødeorganisering
 Man kan kategorisere møder som politiske eller organisatoriske, hvilket styres på selve
@@ -225,7 +224,7 @@ udvalgsopsætningssiden. Som kan findes her:
 
 [domane]/admin/structure/taxonomy/os2web_meetings_tax_committee
 
-[image]
+![Mødeorganisering](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/modeorganisering-0.png)
 
 På brugerens egen side er det muligt at krydse af hvilken af de 2 typer der skal listes i ens
 oversigter. Eller begge.
@@ -233,7 +232,7 @@ oversigter. Eller begge.
 Der er blevet gjort en del for at synliggøre hvilke udvalg der importeres, om de er aktive og
 hvordan de er grupperet. Nedenfor kan et eksempel på denne oversigt ses. 
 
-[image]
+![Mødeorganisering](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/modeorganisering-1.png)
 
 * Aktiv / Inaktiv Hvis et udvalg er sat til aktivt vises de i oversigterne over
 udvalg i løsningen. Er det Inaktivt vises det ikke i oversigter og bør så være grupperet med et andet udvalg for at møder fra dette udvalg kan findes.
@@ -248,7 +247,7 @@ Til brug i oversigterne i dagsordensløsningen er der ofte brug for en forkortet
 udvalg. F.eks. til liste oversigterne på forsiden eller i halvårs kalenderen. På udvalget kan man
 derfor sætte et langt, mellem og kort navn på et udvalg.
 
-[image]
+![Forkortelse af udvalgsnavne](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/forkortelse-af-udvalgsnavne-0.png)
 
 ### Mødeimport
 Udvalgene kan i denne version importeres direkte fra mødestyringen hvis man er
@@ -267,7 +266,8 @@ Brugeroversigten er blevet forbedret så det er nemmere at finde en bruger man s
 men f.eks. også at finde alle brugere der har fået tildelt ”Følger++”. Dette kan bruges til hurtigt
 at lave masse-ændringer, eller til intern revision af hvem der har disse adgange. 
 
-[image]
+![Administration](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/		
+administration-0.png)
 
 Der er arbejdet meget med at gøre løsningen nemmere at konfigurere. Der er derfor mange
 nye konfigurationsmuligheder til selv at styre hvordan dagsordens løsningen er opsat og
