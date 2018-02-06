@@ -266,8 +266,7 @@ Brugeroversigten er blevet forbedret så det er nemmere at finde en bruger man s
 men f.eks. også at finde alle brugere der har fået tildelt ”Følger++”. Dette kan bruges til hurtigt
 at lave masse-ændringer, eller til intern revision af hvem der har disse adgange. 
 
-![Administration](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/		
-administration-0.png)
+![Administration](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/wiki/administration-0.png)
 
 Der er arbejdet meget med at gøre løsningen nemmere at konfigurere. Der er derfor mange
 nye konfigurationsmuligheder til selv at styre hvordan dagsordens løsningen er opsat og
