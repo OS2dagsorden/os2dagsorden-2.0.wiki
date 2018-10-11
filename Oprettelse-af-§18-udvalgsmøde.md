@@ -39,7 +39,18 @@ or by following the main menu: Indstillinger -> Manuel oprettelse af møder
 * Eksterne deltagere - the participants, which on meeting save are automatically getting role os2dagsorden limited (this role ensures that user ONLY has the access to the meetings he is member of)
 * Usynlig - (combined with others Internal/External participants). The user is not visible in the meeting participant's list.
 
-[add documentation about how to create bullet points and BPAs]
+## Adding meeting content
+In order to add the meeting content click on 'Gem og tilføj punkter' below the meeting form:
+
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/bp_creation.png)
+
+In order to add bullet point attachment click on 'Gem og tilføj bilag' below the bullet point form:
+
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/bpa_creation.png)
+
+add text or attachment file. **NB!** You can only either text or attachment visible at a time.
+
+Follow the buttons the get back to the meeting and save it.
 
 # How to make sure the meeting content is deleted after 14 days so that only the meeting metadata is visible
 If the meeting is created for the committee that is "External", then the agenda is only visible to those that are participants of the meeting, or committee admins.
