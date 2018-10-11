@@ -8,7 +8,7 @@ For creating the meeting for a user must have the following role:
 
 that can be done by opening user edit page, e.g. https://svendborg.dagsorden.eu/user/9/simple_edit and selecting the role:
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/right_granting.png)
 
 user ny_test_bruger now has the role.
 
@@ -17,13 +17,13 @@ If a specific committee is of type "External", then in order to add a meeting to
 
 This can be done on the committee edit page, e.g. https://svendborg.dagsorden.eu/taxonomy/term/16/edit:
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/committee_admin_adding.png)
 
 # Adding / editing the meeting
 After the rights have been given, the meeting can be created using the following URL: https://svendborg.dagsorden.eu/agenda/meeting
 or by following the main menu: Indstillinger -> Manuel oprettelse af møder
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/manual_meeting_creation.png)
 
 ## Fields explained:
 * Title - title of the meeting
@@ -39,20 +39,20 @@ or by following the main menu: Indstillinger -> Manuel oprettelse af møder
 * Eksterne deltagere - the participants, which on meeting save are automatically getting role os2dagsorden limited (this role ensures that user ONLY has the access to the meetings he is member of)
 * Usynlig - (combined with others Internal/External participants). The user is not visible in the meeting participant's list.
 
-[add documentation about how to creat bullet points and BPAs]
+[add documentation about how to create bullet points and BPAs]
 
 # How to make sure the meeting content is deleted after 14 days so that only the meeting metadata is visible
 If the meeting is created for the committee that is "External", then the agenda is only visible to those that are participants of the meeting, or committee admins.
 
 At the same time, the agenda **is not** visible to the internal/external participants if the days before meeting start is higher than the value in settings, https://svendborg.dagsorden.eu/admin/config/os2dagsorden/settings:
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/external_committee_timeperiod_settings.png)
 
 This means that the meeting content will only become available from 13th day before meeting start date.
 
 There is no automatic deletion of the content of a meeting, however that can be achieved in a manual way, by clicking 'Anonymiser' on the top of the meeting overview page.
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/anonymize_function.png)
 
 # How to test that all is "secure and can not be accessed by others"
 
@@ -61,7 +61,7 @@ There is no automatic deletion of the content of a meeting, however that can be 
 * Add participant
 * Add some content
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/meeting_external_30d.png)
 
 * meeting created: https://svendborg.dagsorden.eu/meeting/5783
 * **Participant** skifter(uid: 81), can only see meeting's metadata (no content)
@@ -72,7 +72,7 @@ There is no automatic deletion of the content of a meeting, however that can be 
 * Add participant
 * Add some content
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/meeting_external_10d.png)
 
 * meeting created: https://svendborg.dagsorden.eu/meeting/5788
 * **Participant** skifter(uid: 81), can see meeting's content
@@ -83,7 +83,7 @@ There is no automatic deletion of the content of a meeting, however that can be 
 * Add participant
 * Add some content
 
-[picture]
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/meeting_external_5d.png)
 
 * meeting created: https://svendborg.dagsorden.eu/meeting/5791
 * **Participant** skifter(uid: 81), can see meeting's content
