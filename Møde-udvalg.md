@@ -29,4 +29,33 @@ På denne side skal du derefter flytte udvalg fra højre kolonne til venstre.
 
 ![](https://github.com/OS2dagsorden/os2dagsorden-2.0/blob/master/images/Os2dagsorden%20Meeting%20Commitees/subscribe_commitee.jpg)
 
+# Oprettelse/redigering af møder
+Efter rettigheder er blevet givet, kan møder oprettes på følgende URL:
+https://svendborg.dagsorden.eu/agenda/meeting
+eller ved at følge hovedmenuen: Indstillinger -> Manuel oprettelse af møder
 
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/manual_meeting_creation.png)
+
+## Forklaring af felter:
+* Title - Mødets titel
+* Status - Mødets type, f.eks Dagsorden/Referat
+* Mødets farve kode - Bruges ikke mere
+* Start dato - Mødets startdato 
+* Slut dato - Mødets slutdato
+* Lokation - Mødets fysiske lokation (med reference til Location taksonomi)
+* Udvalg - Mødets udvalg (reference til Committee taksonomi)
+* Beskrivelse (Åben) - Åben version af mødets dokument, er tilgængelig for alle der har adgang til at se mødet 
+* Beskrivelse (Lukket) - Lukket version af mødets dokument, tilgængelig for brugere der har adgang til "lukket møde" indhold 
+* Interne deltagere - Normale deltagere
+* Eksterne deltagere - Deltagere der, når mødet gemmes, automatisk får rollen "os2dagsorden limited" hvilket kun giver adgang til det møde de er deltager på 
+* Usynlig - (Kombineret med andre deltagere, både interne og eksterne) Brugere her vil ikke være synlig i deltagerlisten
+
+## Tilføjelse af indhold på møder
+For at tilføje indhold til møder skal der trykkes på'Gem og tilføj punkter' under mødeformularen:
+
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/bp_creation.png)
+
+For at tilføje punkter og bilag skal der klikkes på 'Gem og tilføj bilag' under punkt formularen:
+![](https://raw.githubusercontent.com/OS2dagsorden/os2dagsorden-2.0/master/images/OS2Dagsorden%20External%20committee%20meetings/bpa_creation.png)
+
+Tilføj tekst eller tilføj en fil. **NB!** Der kan kun ses enten tekst eller bilag på et givent tidspunkt, ikke begge dele.
