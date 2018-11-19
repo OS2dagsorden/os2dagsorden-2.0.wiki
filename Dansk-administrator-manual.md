@@ -5,6 +5,7 @@
 [Manuel bruger oprettelse](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Manuel-bruger-oprettelse)
 
 [Manuel oprettelse af §18 udvalg med eksterne brugere](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/Oprettelse-af-%C2%A718-udvalgsm%C3%B8de)
+[Udvalgs-rettighedder]()
 
 [Møde udvalg](https://github.com/OS2dagsorden/os2dagsorden-2.0/wiki/M%C3%B8de-udvalg)
 
